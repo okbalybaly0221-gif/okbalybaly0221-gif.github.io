@@ -1,0 +1,9 @@
+# Seoul Glow Edit
+User-agent: *
+Allow: /
+
+# Ad crawlers
+User-agent: Mediapartners-Google
+Allow: /
+
+Sitemap: https://okbalybaly0221-gif.github.io/sitemap.xml

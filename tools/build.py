@@ -1,0 +1,730 @@
+#!/usr/bin/env python3
+"""Build Seoul Glow Edit from the fragments in src/.
+
+Usage:
+    python3 tools/build.py
+
+The output is plain static HTML at the project root (index.html, posts/*.html),
+ready for GitHub Pages or Cloudflare Pages. Re-run after editing anything in
+src/ or the metadata below.
+"""
+from __future__ import annotations
+
+import html
+import json
+import re
+from pathlib import Path
+from string import Template
+
+ROOT = Path(__file__).resolve().parent.parent
+SRC = ROOT / "src"
+
+# --------------------------------------------------------------------------
+# Site configuration
+# --------------------------------------------------------------------------
+SITE_URL = "https://okbalybaly0221-gif.github.io"
+SITE_HOST = re.sub(r"^https?://", "", SITE_URL).rstrip("/")
+SITE_NAME = "Seoul Glow Edit"
+SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
+SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
+             "Daiso finds under 5,000 won, Myeongdong vs Seongsu, and how "
+             "Korea tax refunds actually work.")
+OG_IMAGE = "/assets/img/og-image.jpg"
+PUBLISHED = "2026-12-10"
+UPDATED = "2026-12-10"
+
+# --------------------------------------------------------------------------
+# Accounts (leave blank until you have them)
+# --------------------------------------------------------------------------
+# GA4 Measurement ID, e.g. "G-ABC123XYZ4". Analytics loads only when set.
+GA_ID = ""
+# AdSense publisher ID, e.g. "ca-pub-1234567890123456". The loader is added
+# to every page only when set; ad units still go in the .ad-slot divs.
+ADSENSE_CLIENT = ""
+
+NAV = [
+    ("Olive Young", "/posts/olive-young-korea-shopping-guide.html", "olive"),
+    ("Daiso", "/posts/daiso-korea-beauty-travel-finds.html", "daiso"),
+    ("Seoul Guides", "/posts/myeongdong-vs-seongsu-kbeauty-shopping.html", "seoul"),
+    ("Tax Refund", "/posts/korea-tax-refund-guide-tourists.html", "tax"),
+    ("About", "/about.html", "about"),
+]
+
+POSTS = [
+    {
+        "slug": "olive-young-korea-shopping-guide",
+        "file": "olive-young-korea-shopping-guide.html",
+        "category": "Olive Young",
+        "filter": "olive-young",
+        "title": "Olive Young Korea Shopping Guide: Best K-Beauty Must-Buys, Instant Tax Refund & Store Tips",
+        "short_title": "The Olive Young shopping guide",
+        "h1": "Olive Young Korea Shopping Guide",
+        "subtitle": "Best K-beauty must-buys, instant tax refund and store tips",
+        "desc": ("How to shop Olive Young in Seoul like a local: which store to "
+                 "pick, what is actually worth buying, how the instant tax "
+                 "refund works, and the mistakes that cost tourists money."),
+        "excerpt": ("A practical walk through Korea's biggest beauty store: the "
+                    "Myeongdong flagships, the shelves worth your suitcase "
+                    "space, and the five-minute tax refund you should never skip."),
+        "image": "/assets/images/olive-young-aisle.jpg",
+        "image_alt": "A brightly lit cosmetics aisle lined with K-beauty products in a Seoul store",
+        "read": "9 min read",
+        "toc": [
+            ("what-is-olive-young", "What Olive Young actually is"),
+            ("which-store", "Which store to visit"),
+            ("what-to-buy", "What is worth buying"),
+            ("tax-refund", "The instant tax refund, step by step"),
+            ("store-tips", "Store tips that save time"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "daiso-korea-beauty-travel-finds",
+        "file": "daiso-korea-beauty-travel-finds.html",
+        "category": "Daiso",
+        "filter": "daiso",
+        "title": "Daiso Korea Beauty & Travel Finds Under 5,000 Won: What Actually Works",
+        "short_title": "Daiso under 5,000 won",
+        "h1": "Daiso Korea: What Actually Works Under 5,000 Won",
+        "subtitle": "Beauty, travel and souvenir finds worth the suitcase space",
+        "desc": ("A tested-by-research guide to Daiso Korea: the six price tiers, "
+                 "the beauty and travel items that earn their place, what to "
+                 "skip, and how to claim the tax refund at the till."),
+        "excerpt": ("Daiso is not a 1,000-won store anymore, but the ceiling is "
+                    "still 5,000 won. Here is what is genuinely good, what is a "
+                    "waste of luggage, and how to buy it tax-free."),
+        "image": "/assets/images/daiso-minis.jpg",
+        "image_alt": "Three small unbranded skincare tubes arranged on a pale marble surface",
+        "read": "8 min read",
+        "toc": [
+            ("prices", "How Daiso pricing works"),
+            ("beauty", "Beauty finds that work"),
+            ("travel", "Travel kit for under 20,000 won"),
+            ("compare", "Daiso or Olive Young?"),
+            ("skip", "What to skip"),
+            ("refund", "Tax refund at Daiso"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "myeongdong-vs-seongsu-kbeauty-shopping",
+        "file": "myeongdong-vs-seongsu-kbeauty-shopping.html",
+        "category": "Seoul Guides",
+        "filter": "seoul",
+        "title": "Myeongdong vs Seongsu-dong: Where to Shop for K-Beauty Flagships & Pop-Ups",
+        "short_title": "Myeongdong or Seongsu?",
+        "h1": "Myeongdong vs Seongsu-dong",
+        "subtitle": "Where to shop for K-beauty flagships, pop-ups and quiet finds",
+        "desc": ("Myeongdong or Seongsu for K-beauty? Compare the flagships, "
+                 "prices, crowds, services and pop-up culture, with a half-day "
+                 "plan that fits both neighbourhoods into one trip."),
+        "excerpt": ("One neighbourhood is a 24-hour beauty conveyor belt; the "
+                    "other is where brands open their strangest, best-designed "
+                    "spaces. Here is how to choose — or do both in a day."),
+        "image": "/assets/images/seongsu-street.jpg",
+        "image_alt": "A quiet Seoul side street with low-rise buildings, parked cars and a few pedestrians",
+        "read": "10 min read",
+        "toc": [
+            ("quick-answer", "The quick answer"),
+            ("myeongdong", "Myeongdong: the beauty conveyor belt"),
+            ("seongsu", "Seongsu-dong: the brand playground"),
+            ("compare", "Side by side"),
+            ("plan", "A half-day plan"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "korea-tax-refund-guide-tourists",
+        "file": "korea-tax-refund-guide-tourists.html",
+        "category": "Tax Refund",
+        "filter": "tax",
+        "title": "Korea Tax Refund Guide for Tourists: Olive Young, Department Stores & Airport Claims",
+        "short_title": "Korea tax refund guide",
+        "h1": "Korea Tax Refund Guide for Tourists",
+        "subtitle": "Olive Young, department stores and airport claims, explained",
+        "desc": ("The 2026 rules in plain English: 15,000 won minimum, the "
+                 "1,000,000 won instant-refund cap, the 5,000,000 won trip "
+                 "limit, and exactly what to do at Incheon airport."),
+        "excerpt": ("Korea's refund system is generous but fussy: three limits, "
+                    "two systems and one passport. This is the version you can "
+                    "read in the taxi to the airport."),
+        "image": "/assets/images/tax-receipts.jpg",
+        "image_alt": "A shopper sorting paper receipts from a black wallet",
+        "read": "11 min read",
+        "toc": [
+            ("who", "Who qualifies"),
+            ("numbers", "The four numbers"),
+            ("instant", "Instant refund at the till"),
+            ("downtown", "Downtown and airport refunds"),
+            ("airport", "At Incheon airport, step by step"),
+            ("mistakes", "Mistakes that cost money"),
+            ("faq", "FAQ"),
+        ],
+    },
+]
+
+PAGES = [
+    {
+        "file": "about.html",
+        "nav": "about",
+        "title": "About Seoul Glow Edit — An Independent Seoul Shopping Guide",
+        "desc": ("Who writes Seoul Glow Edit, how we check prices and policies, "
+                 "our editorial standards, photo credits and how to get in touch."),
+        "h1": "About Seoul Glow Edit",
+        "body": "about.body.html",
+    },
+    {
+        "file": "contact.html",
+        "nav": "contact",
+        "title": "Contact Seoul Glow Edit",
+        "desc": ("Corrections, questions, partnership enquiries and reader mail. "
+                 "Here is how to reach the Seoul Glow Edit desk."),
+        "h1": "Contact",
+        "body": "contact.body.html",
+    },
+    {
+        "file": "privacy-policy.html",
+        "nav": "privacy",
+        "title": "Privacy Policy — Seoul Glow Edit",
+        "desc": ("How Seoul Glow Edit handles data: Google Analytics, Google "
+                 "AdSense cookies, the DART cookie, the visitor counter, your "
+                 "rights and how to opt out of personalised advertising."),
+        "h1": "Privacy Policy",
+        "body": "privacy-policy.body.html",
+    },
+    {
+        "file": "terms.html",
+        "nav": "terms",
+        "title": "Terms of Use & Editorial Disclaimer — Seoul Glow Edit",
+        "desc": ("Terms of use, editorial policy, affiliate disclosure and "
+                 "disclaimers for Seoul Glow Edit."),
+        "h1": "Terms of Use",
+        "body": "terms.body.html",
+    },
+]
+
+# --------------------------------------------------------------------------
+# Templates
+# --------------------------------------------------------------------------
+HEAD = Template("""<!DOCTYPE html>
+<html lang="en" data-ga-id="$ga_id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title>
+  <meta name="description" content="$description">
+  <link rel="canonical" href="$canonical">
+  <meta name="robots" content="$robots">
+  <meta name="theme-color" content="#faf5ec">
+  <meta name="author" content="Seoul Glow Edit">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="$og_type">
+  <meta property="og:site_name" content="$site_name">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="$og_title">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$canonical">
+  <meta property="og:image" content="$og_image">
+  <meta property="og:image:alt" content="$og_image_alt">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="$og_title">
+  <meta name="twitter:description" content="$description">
+  <meta name="twitter:image" content="$og_image">
+
+  <link rel="icon" href="$prefix/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="$prefix/assets/img/logo.svg">
+
+  <!-- Fonts are self-hosted for speed and privacy (SIL Open Font License). -->
+  <link rel="preload" href="$prefix/assets/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="$prefix/assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="$prefix/assets/css/fonts.css">
+  <link rel="stylesheet" href="$prefix/assets/css/style.css">
+
+  <!-- Google Analytics 4 ----------------------------------------------------
+       Paste your Measurement ID (G-XXXXXXXXXX) into data-ga-id on the <html>
+       tag above; assets/js/site.js loads gtag.js only when an ID is present.
+       Standard snippet, for reference:
+
+       <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+       <script>
+         window.dataLayer = window.dataLayer || [];
+         function gtag(){dataLayer.push(arguments);}
+         gtag('js', new Date());
+         gtag('config', 'G-XXXXXXXXXX');
+       </script>
+  ------------------------------------------------------------------------- -->
+
+  <!-- Google AdSense -------------------------------------------------------
+       Paste the AdSense loader here after your site is approved:
+
+       <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+
+       Ad units go inside the .ad-slot placeholders marked "AdSense Slot".
+       Empty slots collapse to nothing, so there is no grey box before ads run.
+  ------------------------------------------------------------------------- -->
+
+$jsonld
+$adsense_loader
+  <script src="$prefix/assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+""")
+
+HEADER = Template("""  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="$prefix/index.html" aria-label="Seoul Glow Edit — home">
+        <img class="brand__mark" src="$prefix/assets/img/logo.svg" width="34" height="34" alt="">
+        <span class="brand__text">
+          <span class="brand__name">Seoul Glow Edit</span>
+          <span class="brand__tag">K-beauty · Seoul · Shopping</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+$nav_links
+      </nav>
+
+      <div class="header-cta">
+        <a class="btn" href="$prefix/posts/olive-young-korea-shopping-guide.html">Start here</a>
+      </div>
+
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" data-mobile-nav>
+      <div class="wrap">
+$mobile_links
+      </div>
+    </nav>
+  </header>
+""")
+
+FOOTER = Template("""  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="$prefix/index.html" aria-label="Seoul Glow Edit — home">
+            <img class="brand__mark" src="$prefix/assets/img/logo.svg" width="34" height="34" alt="">
+            <span class="brand__text">
+              <span class="brand__name">Seoul Glow Edit</span>
+              <span class="brand__tag">K-beauty · Seoul · Shopping</span>
+            </span>
+          </a>
+          <p>An independent editorial guide to buying K-beauty and shopping Seoul well — written for visitors, checked against official sources, and free of paid rankings.</p>
+        </div>
+
+        <div class="footer-col">
+          <h2>Guides</h2>
+          <ul>
+$footer_guides
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2>The edit</h2>
+          <ul>
+            <li><a href="$prefix/about.html">About us</a></li>
+            <li><a href="$prefix/about.html#standards">Editorial standards</a></li>
+            <li><a href="$prefix/contact.html">Contact</a></li>
+            <li><a href="$prefix/terms.html#affiliate">Affiliate policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="$prefix/privacy-policy.html">Privacy policy</a></li>
+            <li><a href="$prefix/terms.html">Terms of use</a></li>
+            <li><a href="$prefix/sitemap.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Seoul Glow Edit. All rights reserved. Prices and policies change — check before you travel.</p>
+        <div class="footer-legal">
+          <a href="$prefix/privacy-policy.html">Privacy</a>
+          <a href="$prefix/terms.html">Terms</a>
+          <a href="$prefix/contact.html">Contact</a>
+          <span class="visitors" data-visitor-counter data-site="$site_host" hidden>
+            <span>Visitors</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+""")
+
+# --------------------------------------------------------------------------
+# Helpers
+# --------------------------------------------------------------------------
+def absolute(path: str) -> str:
+    if path == "/":
+        return SITE_URL + "/"
+    return SITE_URL + path
+
+
+def page_jsonld(*items: dict) -> str:
+    if not items:
+        return ""
+    data = items[0] if len(items) == 1 else {"@context": "https://schema.org", "@graph": items}
+    if len(items) == 1:
+        data = dict(data)
+        data["@context"] = "https://schema.org"
+    payload = json.dumps(data, ensure_ascii=False, indent=2)
+    return '  <script type="application/ld+json">\n' + payload + "\n  </script>"
+
+
+def website_schema() -> dict:
+    return {
+        "@type": "WebSite",
+        "@id": SITE_URL + "/#website",
+        "url": SITE_URL + "/",
+        "name": SITE_NAME,
+        "description": SITE_DESC,
+        "inLanguage": "en",
+        "publisher": {"@id": SITE_URL + "/#organization"},
+    }
+
+
+def organization_schema() -> dict:
+    return {
+        "@type": "Organization",
+        "@id": SITE_URL + "/#organization",
+        "name": SITE_NAME,
+        "url": SITE_URL + "/",
+        "logo": absolute("/assets/img/logo.svg"),
+        "description": "An independent K-beauty and Seoul shopping magazine.",
+    }
+
+
+def article_schema(post: dict) -> dict:
+    url = absolute("/posts/" + post["file"])
+    return {
+        "@type": "Article",
+        "@id": url + "#article",
+        "headline": post["title"],
+        "description": post["desc"],
+        "image": [absolute(post["image"])],
+        "datePublished": PUBLISHED,
+        "dateModified": UPDATED,
+        "inLanguage": "en",
+        "articleSection": post["category"],
+        "author": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL + "/about.html"},
+        "publisher": {"@id": SITE_URL + "/#organization"},
+        "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+        "isAccessibleForFree": True,
+    }
+
+
+def breadcrumb_schema(items: list[tuple[str, str]]) -> dict:
+    return {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": name, "item": absolute(path)}
+            for i, (name, path) in enumerate(items, start=1)
+        ],
+    }
+
+
+def nav_markup(prefix: str, active: str, mobile: bool = False) -> str:
+    lines = []
+    for label, path, key in NAV:
+        current = ' aria-current="page"' if key == active else ""
+        cls = "" if mobile else ""
+        lines.append(f'        <a href="{prefix}{path}"{current}>{label}</a>')
+    return "\n".join(lines)
+
+
+def render_shell(prefix: str, active: str, head_values: dict, body: str, footer: str | None = None, robots: str = "index, follow, max-image-preview:large") -> str:
+    adsense_loader = (
+        '  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='
+        + ADSENSE_CLIENT + '" crossorigin="anonymous"></script>'
+        if ADSENSE_CLIENT else
+        '  <!-- AdSense loader: set ADSENSE_CLIENT in tools/build.py after approval. -->'
+    )
+    head = HEAD.substitute(prefix=prefix, site_name=SITE_NAME, robots=robots,
+                           ga_id=GA_ID, adsense_loader=adsense_loader, **head_values)
+    header = HEADER.substitute(
+        prefix=prefix,
+        nav_links=nav_markup(prefix, active),
+        mobile_links=nav_markup(prefix, active, mobile=True),
+    )
+    foot = footer if footer is not None else FOOTER.substitute(
+        prefix=prefix,
+        site_host=SITE_HOST,
+        footer_guides="\n".join(
+            f'            <li><a href="{prefix}/posts/{p["file"]}">{html.escape(p["short_title"])}</a></li>'
+            for p in POSTS
+        ),
+    )
+    return head + header + body + foot + "\n</body>\n</html>\n"
+
+
+def read_src(name: str) -> str:
+    return (SRC / name).read_text(encoding="utf-8")
+
+
+# --------------------------------------------------------------------------
+# Page builders
+# --------------------------------------------------------------------------
+def build_home() -> str:
+    canonical = SITE_URL + "/"
+    jsonld = page_jsonld(
+        website_schema(),
+        organization_schema(),
+        breadcrumb_schema([("Home", "/")]),
+    )
+    body = read_src("home.body.html")
+    body = '<main id="main">\n' + body + "\n</main>"
+    latest = []
+    for p in POSTS:
+        latest.append(f"""          <article class="card" data-category="{p['filter']}">
+            <a class="card__media" href="posts/{p['file']}">
+              <img src="assets/images/{Path(p['image']).name}" alt="{html.escape(p['image_alt'])}" width="1200" height="800" loading="lazy" decoding="async">
+            </a>
+            <p class="card__cat">{p['category']}</p>
+            <h3 class="card__title"><a href="posts/{p['file']}">{html.escape(p['short_title'])}</a></h3>
+            <p class="card__excerpt">{html.escape(p['excerpt'])}</p>
+            <p class="card__meta"><span>{p['read']}</span><span>Updated 10 Dec 2026</span></p>
+          </article>""")
+    body = body.replace("<!-- LATEST_CARDS -->", "\n".join(latest))
+    head_values = dict(
+        title="Seoul Glow Edit — K-Beauty & Seoul Shopping Guide",
+        description=SITE_DESC,
+        canonical=canonical,
+        og_type="website",
+        og_title="Seoul Glow Edit — K-Beauty & Seoul Shopping Guide",
+        og_image=absolute(OG_IMAGE),
+        og_image_alt="Seoul Glow Edit — the K-beauty and Seoul shopping edit",
+        jsonld=jsonld,
+    )
+    return render_shell(".", "home", head_values, body)
+
+
+def build_post(post: dict) -> str:
+    canonical = absolute("/posts/" + post["file"])
+    body_file = "posts/" + post["file"].replace(".html", ".body.html")
+    prose = read_src(body_file)
+
+    toc_items = "\n".join(
+        f'            <li><a href="#{anchor}">{html.escape(label)}</a></li>'
+        for anchor, label in post["toc"]
+    )
+    inline_toc = f"""        <nav class="toc toc--inline" aria-label="In this guide">
+          <h2>In this guide</h2>
+          <ol>
+{toc_items}
+          </ol>
+        </nav>"""
+
+    related = [p for p in POSTS if p["file"] != post["file"]]
+    related_cards = "\n".join(
+        f"""          <article class="card">
+            <a class="card__media" href="{p['file']}">
+              <img src="../assets/images/{Path(p['image']).name}" alt="{html.escape(p['image_alt'])}" width="1200" height="800" loading="lazy" decoding="async">
+            </a>
+            <p class="card__cat">{p['category']}</p>
+            <h3 class="card__title"><a href="{p['file']}">{html.escape(p['short_title'])}</a></h3>
+            <p class="card__meta"><span>{p['read']}</span></p>
+          </article>"""
+        for p in related[:2]
+    )
+
+    body = f"""<main id="main">
+  <div class="wrap">
+    <nav aria-label="Breadcrumb">
+      <ol class="breadcrumb">
+        <li><a href="../index.html">Home</a></li>
+        <li>{post['category']}</li>
+      </ol>
+    </nav>
+
+    <header class="article-head">
+      <p class="eyebrow">{post['category']} · Seoul shopping guide</p>
+      <h1>{html.escape(post['h1'])}</h1>
+      <p class="dek">{html.escape(post['subtitle'])}</p>
+      <div class="article-meta">
+        <span>By <strong>Seoul Glow Edit</strong></span>
+        <span class="dot">·</span>
+        <span>Updated <time datetime="{UPDATED}">10 December 2026</time></span>
+        <span class="dot">·</span>
+        <span>{post['read']}</span>
+        <span class="dot">·</span>
+        <span>Independent guide. No paid placements.</span>
+      </div>
+    </header>
+
+    <figure class="article-figure">
+      <img src="../assets/images/{Path(post['image']).name}" alt="{html.escape(post['image_alt'])}" width="1600" height="900">
+      <figcaption>{html.escape(post['image_alt'])}. Photo: Pexels.</figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap article-layout">
+    <div>
+{inline_toc}
+
+      <div class="ad-slot ad-slot--leaderboard"><!-- AdSense Slot: article-top (responsive display) --></div>
+
+      <div class="prose">
+{prose}
+      </div>
+
+      <div class="ad-slot ad-slot--leaderboard"><!-- AdSense Slot: article-bottom (responsive display) --></div>
+
+      <div class="author-box">
+        <img class="author-box__mark" src="../assets/img/logo.svg" width="44" height="44" alt="">
+        <div>
+          <h2>Seoul Glow Edit</h2>
+          <p>An independent Seoul shopping desk. We check store details, prices and refund rules against official sources, and we tell you when something is an opinion rather than a fact. <a href="../about.html#standards">Read our editorial standards</a>.</p>
+        </div>
+      </div>
+
+      <section class="related" aria-labelledby="related-title">
+        <h2 id="related-title">Keep reading</h2>
+        <div class="card-grid">
+{related_cards}
+        </div>
+      </section>
+    </div>
+
+    <aside class="sidebar" aria-label="Guide sidebar">
+      <nav class="toc" aria-label="In this guide">
+        <h2>In this guide</h2>
+        <ol>
+{toc_items}
+        </ol>
+      </nav>
+
+      <div class="ad-slot ad-slot--sidebar"><!-- AdSense Slot: article-sidebar (300x250) --></div>
+
+      <div class="sidebar-card sidebar-card--accent">
+        <h2>First trip to Seoul?</h2>
+        <p>Start with the Olive Young guide. It covers the stores, the refund and the shelves worth your luggage space.</p>
+        <a class="btn" href="olive-young-korea-shopping-guide.html">Read the guide</a>
+      </div>
+
+      <div class="sidebar-card">
+        <h2>The short version</h2>
+        <ul class="sidebar-list">
+          <li><a href="korea-tax-refund-guide-tourists.html">Tax refund: 15,000 won minimum</a></li>
+          <li><a href="daiso-korea-beauty-travel-finds.html">Daiso: nothing over 5,000 won</a></li>
+          <li><a href="myeongdong-vs-seongsu-kbeauty-shopping.html">Myeongdong or Seongsu?</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</main>"""
+
+    jsonld = page_jsonld(
+        article_schema(post),
+        organization_schema(),
+        breadcrumb_schema([("Home", "/"), (post["category"], "/posts/" + post["file"])]),
+    )
+    head_values = dict(
+        title=post["title"] + " | Seoul Glow Edit",
+        description=post["desc"],
+        canonical=canonical,
+        og_type="article",
+        og_title=post["title"],
+        og_image=absolute(post["image"]),
+        og_image_alt=post["image_alt"],
+        jsonld=jsonld,
+    )
+    return render_shell("..", post["filter"], head_values, body)
+
+
+def build_page(page: dict) -> str:
+    canonical = absolute("/" + page["file"])
+    body = read_src(page["body"])
+    body = '<main id="main">\n' + body + "\n</main>"
+    jsonld = page_jsonld(
+        {"@type": "WebPage", "name": page["title"], "url": canonical,
+         "description": page["desc"], "inLanguage": "en",
+         "publisher": {"@id": SITE_URL + "/#organization"}},
+        organization_schema(),
+        breadcrumb_schema([("Home", "/"), (page["h1"], "/" + page["file"])]),
+    )
+    head_values = dict(
+        title=page["title"],
+        description=page["desc"],
+        canonical=canonical,
+        og_type="website",
+        og_title=page["title"],
+        og_image=absolute(OG_IMAGE),
+        og_image_alt="Seoul Glow Edit",
+        jsonld=jsonld,
+    )
+    return render_shell(".", page["nav"], head_values, body)
+
+
+def build_404() -> str:
+    body = read_src("404.body.html")
+    body = '<main id="main">\n' + body + "\n</main>"
+    head_values = dict(
+        title="Page not found — Seoul Glow Edit",
+        description="That page has moved or never existed.",
+        canonical=SITE_URL + "/404.html",
+        og_type="website",
+        og_title="Page not found — Seoul Glow Edit",
+        og_image=absolute(OG_IMAGE),
+        og_image_alt="Seoul Glow Edit",
+        jsonld="",
+    )
+    return render_shell(".", "", head_values, body, robots="noindex, follow")
+
+
+def build_sitemap() -> str:
+    urls = [("/", "1.0")]
+    urls += [("/posts/" + p["file"], "0.9") for p in POSTS]
+    urls += [(f"/{p['file']}", "0.5") for p in PAGES]
+    lines = ['<?xml version="1.0" encoding="UTF-8"?>',
+             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for path, priority in urls:
+        lines += [
+            "  <url>",
+            f"    <loc>{absolute(path)}</loc>",
+            f"    <lastmod>{UPDATED}</lastmod>",
+            "    <changefreq>monthly</changefreq>",
+            f"    <priority>{priority}</priority>",
+            "  </url>",
+        ]
+    lines.append("</urlset>")
+    return "\n".join(lines) + "\n"
+
+
+def build_robots() -> str:
+    return f"""# Seoul Glow Edit
+User-agent: *
+Allow: /
+
+# Ad crawlers
+User-agent: Mediapartners-Google
+Allow: /
+
+Sitemap: {SITE_URL}/sitemap.xml
+"""
+
+
+def main() -> None:
+    (ROOT / "index.html").write_text(build_home(), encoding="utf-8")
+    for post in POSTS:
+        (ROOT / "posts").mkdir(exist_ok=True)
+        (ROOT / "posts" / post["file"]).write_text(build_post(post), encoding="utf-8")
+    for page in PAGES:
+        (ROOT / page["file"]).write_text(build_page(page), encoding="utf-8")
+    (ROOT / "404.html").write_text(build_404(), encoding="utf-8")
+    (ROOT / "sitemap.xml").write_text(build_sitemap(), encoding="utf-8")
+    (ROOT / "robots.txt").write_text(build_robots(), encoding="utf-8")
+    print("Built:", 1 + len(POSTS) + len(PAGES) + 1, "HTML pages, sitemap.xml, robots.txt")
+
+
+if __name__ == "__main__":
+    main()
