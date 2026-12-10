@@ -19,7 +19,6 @@ attribution; this file records the source for transparency and for replacing ima
 | `tax-receipts.jpg` | https://www.pexels.com/photo/4968388/ |
 | `tax-receipt-long.jpg` | https://www.pexels.com/photo/4959926/ |
 | `incheon-airport.jpg` | https://www.pexels.com/photo/32211619/ |
-| `passport.jpg` | https://www.pexels.com/photo/33497885/ |
 | `seoul-skyline.jpg` | https://www.pexels.com/photo/3142005/ |
 | `beauty-store-wood.jpg` | https://www.pexels.com/photo/36722832/ |
 | `assets/img/og-image.jpg` | Derived from `hero-myeongdong.jpg` (Pexels 32014924), overlaid with original type |

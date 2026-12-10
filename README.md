@@ -166,7 +166,13 @@ Or upload this folder manually: **Add file → Upload files**, commit, then
 
 `tools/shoot.py` opens every page at 1440×900 and 390×844, saves full-page screenshots to
 `previews/`, exercises the home filter and mobile menu, and prints console, network and
-interaction problems. Run it after changes:
+interaction problems. It needs Playwright once:
+
+```bash
+pip install playwright && python3 -m playwright install chromium
+```
+
+Run it after changes:
 
 ```bash
 python3 tools/shoot.py            # local server

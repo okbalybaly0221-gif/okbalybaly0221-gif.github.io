@@ -6,7 +6,7 @@ Usage:
     python3 tools/shoot.py https://...     # shoots a deployed site instead
 
 Output: previews/{name}-desktop.png, previews/{name}-mobile.png,
-plus previews/above-the-fold-*.png and a console/network report.
+plus per-page *-fold.png viewport shots and a console/network report.
 """
 from __future__ import annotations
 

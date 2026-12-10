@@ -1628,8 +1628,14 @@ hr {
 
   .table-wrap table {
     display: block;
+    width: 100%;
     min-width: 0;
     font-size: .86rem;
+  }
+
+  .table-wrap caption {
+    display: block;
+    width: 100%;
   }
 
   .table-wrap thead { display: none; }
