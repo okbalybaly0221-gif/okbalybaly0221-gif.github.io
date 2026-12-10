@@ -1,4 +1,4 @@
-# Seoul Glow Edit
+# Seoul Beauty Note
 User-agent: *
 Allow: /
 
@@ -6,4 +6,4 @@ Allow: /
 User-agent: Mediapartners-Google
 Allow: /
 
-Sitemap: https://okbalybaly0221-gif.github.io/sitemap.xml
+Sitemap: https://seoulbeautynote.com/sitemap.xml

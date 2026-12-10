@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build Seoul Glow Edit from the fragments in src/.
+"""Build Seoul Beauty Note from the fragments in src/.
 
 Usage:
     python3 tools/build.py
@@ -24,9 +24,9 @@ SRC = ROOT / "src"
 # --------------------------------------------------------------------------
 # Site configuration
 # --------------------------------------------------------------------------
-SITE_URL = "https://okbalybaly0221-gif.github.io"
+SITE_URL = "https://seoulbeautynote.com"
 SITE_HOST = re.sub(r"^https?://", "", SITE_URL).rstrip("/")
-SITE_NAME = "Seoul Glow Edit"
+SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
 SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "Daiso finds under 5,000 won, Myeongdong vs Seongsu, and how "
@@ -169,26 +169,26 @@ PAGES = [
     {
         "file": "about.html",
         "nav": "about",
-        "title": "About Seoul Glow Edit — An Independent Seoul Shopping Guide",
-        "desc": ("Who writes Seoul Glow Edit, how we check prices and policies, "
+        "title": "About Seoul Beauty Note — An Independent Seoul Shopping Guide",
+        "desc": ("Who writes Seoul Beauty Note, how we check prices and policies, "
                  "our editorial standards, photo credits and how to get in touch."),
-        "h1": "About Seoul Glow Edit",
+        "h1": "About Seoul Beauty Note",
         "body": "about.body.html",
     },
     {
         "file": "contact.html",
         "nav": "contact",
-        "title": "Contact Seoul Glow Edit",
+        "title": "Contact Seoul Beauty Note",
         "desc": ("Corrections, questions, partnership enquiries and reader mail. "
-                 "Here is how to reach the Seoul Glow Edit desk."),
+                 "Here is how to reach the Seoul Beauty Note desk."),
         "h1": "Contact",
         "body": "contact.body.html",
     },
     {
         "file": "privacy-policy.html",
         "nav": "privacy",
-        "title": "Privacy Policy — Seoul Glow Edit",
-        "desc": ("How Seoul Glow Edit handles data: Google Analytics, AdSense and DART "
+        "title": "Privacy Policy — Seoul Beauty Note",
+        "desc": ("How Seoul Beauty Note handles data: Google Analytics, AdSense and DART "
                  "cookies, the visitor counter, your rights and how to opt out of "
                  "personalised ads."),
         "h1": "Privacy Policy",
@@ -197,9 +197,9 @@ PAGES = [
     {
         "file": "terms.html",
         "nav": "terms",
-        "title": "Terms of Use & Editorial Disclaimer — Seoul Glow Edit",
+        "title": "Terms of Use & Editorial Disclaimer — Seoul Beauty Note",
         "desc": ("Terms of use, editorial policy, affiliate disclosure and "
-                 "disclaimers for Seoul Glow Edit."),
+                 "disclaimers for Seoul Beauty Note."),
         "h1": "Terms of Use",
         "body": "terms.body.html",
     },
@@ -218,7 +218,7 @@ HEAD = Template("""<!DOCTYPE html>
   <link rel="canonical" href="$canonical">
   <meta name="robots" content="$robots">
   <meta name="theme-color" content="#faf5ec">
-  <meta name="author" content="Seoul Glow Edit">
+  <meta name="author" content="Seoul Beauty Note">
 
   <!-- Open Graph -->
   <meta property="og:type" content="$og_type">
@@ -279,10 +279,10 @@ $adsense_loader
 
 HEADER = Template("""  <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="$prefix/index.html" aria-label="Seoul Glow Edit — home">
+      <a class="brand" href="$prefix/index.html" aria-label="Seoul Beauty Note — home">
         <img class="brand__mark" src="$prefix/assets/img/logo.svg" width="34" height="34" alt="">
         <span class="brand__text">
-          <span class="brand__name">Seoul Glow Edit</span>
+          <span class="brand__name">Seoul Beauty Note</span>
           <span class="brand__tag">K-beauty · Seoul · Shopping</span>
         </span>
       </a>
@@ -312,10 +312,10 @@ FOOTER = Template("""  <footer class="site-footer">
     <div class="wrap">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a class="brand" href="$prefix/index.html" aria-label="Seoul Glow Edit — home">
+          <a class="brand" href="$prefix/index.html" aria-label="Seoul Beauty Note — home">
             <img class="brand__mark" src="$prefix/assets/img/logo.svg" width="34" height="34" alt="">
             <span class="brand__text">
-              <span class="brand__name">Seoul Glow Edit</span>
+              <span class="brand__name">Seoul Beauty Note</span>
               <span class="brand__tag">K-beauty · Seoul · Shopping</span>
             </span>
           </a>
@@ -350,7 +350,7 @@ $footer_guides
       </div>
 
       <div class="footer-bottom">
-        <p>&copy; <span data-year>2026</span> Seoul Glow Edit. All rights reserved. Prices and policies change — check before you travel.</p>
+        <p>&copy; <span data-year>2026</span> Seoul Beauty Note. All rights reserved. Prices and policies change — check before you travel.</p>
         <div class="footer-legal">
           <a href="$prefix/privacy-policy.html">Privacy</a>
           <a href="$prefix/terms.html">Terms</a>
@@ -516,13 +516,13 @@ def build_home() -> str:
           </article>""")
     body = body.replace("<!-- LATEST_CARDS -->", "\n".join(latest))
     head_values = dict(
-        title="Seoul Glow Edit — K-Beauty & Seoul Shopping Guide",
+        title="Seoul Beauty Note — K-Beauty & Seoul Shopping Guide",
         description=SITE_DESC,
         canonical=canonical,
         og_type="website",
-        og_title="Seoul Glow Edit — K-Beauty & Seoul Shopping Guide",
+        og_title="Seoul Beauty Note — K-Beauty & Seoul Shopping Guide",
         og_image=absolute(OG_IMAGE),
-        og_image_alt="Seoul Glow Edit — the K-beauty and Seoul shopping edit",
+        og_image_alt="Seoul Beauty Note — the K-beauty and Seoul shopping edit",
         jsonld=jsonld,
     )
     return render_shell(".", "home", head_values, body,
@@ -572,7 +572,7 @@ def build_post(post: dict) -> str:
       <h1>{html.escape(post['h1'])}</h1>
       <p class="dek">{html.escape(post['subtitle'])}</p>
       <div class="article-meta">
-        <span>By <strong>Seoul Glow Edit</strong></span>
+        <span>By <strong>Seoul Beauty Note</strong></span>
         <span class="dot">·</span>
         <span>Updated <time datetime="{UPDATED}">10 December 2026</time></span>
         <span class="dot">·</span>
@@ -603,7 +603,7 @@ def build_post(post: dict) -> str:
       <div class="author-box">
         <img class="author-box__mark" src="../assets/img/logo.svg" width="44" height="44" alt="">
         <div>
-          <h2>Seoul Glow Edit</h2>
+          <h2>Seoul Beauty Note</h2>
           <p>An independent Seoul shopping desk. We check store details, prices and refund rules against official sources, and we tell you when something is an opinion rather than a fact. <a href="../about.html#standards">Read our editorial standards</a>.</p>
         </div>
       </div>
@@ -684,7 +684,7 @@ def build_page(page: dict) -> str:
         og_type="website",
         og_title=page["title"],
         og_image=absolute(OG_IMAGE),
-        og_image_alt="Seoul Glow Edit",
+        og_image_alt="Seoul Beauty Note",
         jsonld=jsonld,
     )
     return render_shell(".", page["nav"], head_values, body)
@@ -694,13 +694,13 @@ def build_404() -> str:
     body = read_src("404.body.html")
     body = '<main id="main">\n' + body + "\n</main>"
     head_values = dict(
-        title="Page not found — Seoul Glow Edit",
+        title="Page not found — Seoul Beauty Note",
         description="That page has moved or never existed.",
         canonical=SITE_URL + "/404.html",
         og_type="website",
-        og_title="Page not found — Seoul Glow Edit",
+        og_title="Page not found — Seoul Beauty Note",
         og_image=absolute(OG_IMAGE),
-        og_image_alt="Seoul Glow Edit",
+        og_image_alt="Seoul Beauty Note",
         jsonld="",
     )
     return render_shell(".", "", head_values, body, robots="noindex, follow")
@@ -726,7 +726,7 @@ def build_sitemap() -> str:
 
 
 def build_robots() -> str:
-    return f"""# Seoul Glow Edit
+    return f"""# Seoul Beauty Note
 User-agent: *
 Allow: /
 

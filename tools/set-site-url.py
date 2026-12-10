@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Point the whole site at a new domain.
 
-    python3 tools/set-site-url.py https://seoulglowedit.com
+    python3 tools/set-site-url.py https://seoulbeautynote.com
 
 Updates SITE_URL in tools/build.py, rewrites canonical / Open Graph / JSON-LD
 URLs and sitemap.xml / robots.txt in the built files, and remembers the new

@@ -1,4 +1,4 @@
-# Seoul Glow Edit
+# Seoul Beauty Note
 
 An English-language, AdSense-ready editorial site about K-beauty and shopping in Seoul:
 Olive Young, Daiso, Myeongdong vs Seongsu, and Korea's tourist tax refund.
@@ -53,22 +53,38 @@ python3 tools/build.py
 The script regenerates all HTML, `sitemap.xml` and `robots.txt`. If you prefer to edit the
 built HTML directly, skip the build — but the next build will overwrite those edits.
 
-## Change the domain
+## Domain and DNS
 
-The site currently uses `https://okbalybaly0221-gif.github.io` in canonical URLs, Open
-Graph tags, JSON-LD, the sitemap and robots.txt. To move it to a custom domain:
+The site is already configured for **https://seoulbeautynote.com**:
+
+- `SITE_URL` in `tools/build.py` is `https://seoulbeautynote.com`, so canonical tags,
+  Open Graph URLs, JSON-LD, `sitemap.xml` and `robots.txt` all use it.
+- A `CNAME` file at the root contains `seoulbeautynote.com` for GitHub Pages.
+- The footer visitor counter uses `seoulbeautynote.com` as its hits.sh key.
+
+To change the domain later:
 
 ```bash
-python3 tools/set-site-url.py https://seoulglowedit.com
+python3 tools/set-site-url.py https://newdomain.com
+echo "newdomain.com" > CNAME
 ```
 
-Then add the domain in GitHub **Settings → Pages → Custom domain** and create the DNS
-records GitHub shows. The script also updates `SITE_URL` in `tools/build.py`, so future
-builds keep the new domain.
+Then update the custom domain in GitHub **Settings → Pages** and the DNS records.
 
-After a domain change, update the visitor counter key too: the footer uses
-`data-site="<domain>"` (generated from `SITE_HOST` in `tools/build.py`). The counter is a
-separate hits.sh key per domain, so a new domain starts a new count.
+### GitHub Pages DNS for an apex domain
+
+At your DNS provider, point the apex (`@`) at GitHub's Pages IPs:
+
+```
+185.199.108.153
+185.199.109.153
+185.199.110.153
+185.199.111.153
+```
+
+and point `www` at `<username>.github.io` with a CNAME record. In **Settings → Pages →
+Custom domain**, enter `seoulbeautynote.com`, save, wait for the DNS check, then enable
+**Enforce HTTPS**. GitHub's screen shows the current records if they differ.
 
 ## Google Analytics 4
 
@@ -114,7 +130,7 @@ accurate source for visitors, sessions and engagement.
 
 ## Contact email
 
-`contact.html` and the privacy/terms pages use **hello@seoulglowedit.com** as a placeholder.
+`contact.html` and the privacy/terms pages use **hello@seoulbeautynote.com** as a placeholder.
 Replace it with a mailbox you actually monitor before relying on the contact page. The
 form opens the visitor's email app with the message pre-filled; nothing is stored on the
 site. For a hosted form instead, swap the form action for Formspree/Google Forms and remove
@@ -127,13 +143,13 @@ The repository is intended to be published from the root of the `main` branch.
 ### If Pickle's GitHub connection can create repositories
 
 ```bash
-./tools/deploy.sh                       # publishes to okbalybaly0221-gif.github.io
-./tools/deploy.sh seoul-glow-edit       # project repo, site lives at /seoul-glow-edit/
+./tools/deploy.sh                       # default repo: seoul-beauty-note
+./tools/deploy.sh another-repo-name     # any repo name works with the CNAME
 ```
 
-The script commits, pushes and enables Pages. For a project repository, run
-`tools/set-site-url.py https://okbalybaly0221-gif.github.io/seoul-glow-edit` first so
-canonical URLs match the subpath.
+The script commits, pushes and enables Pages. The `CNAME` file and the canonical URLs
+already point at `https://seoulbeautynote.com`, so a project repository still serves the
+custom domain once DNS is set.
 
 ### If repository creation is blocked (current state)
 
@@ -144,7 +160,7 @@ The connected GitHub App can read public repositories but returned
    `okbalybaly0221-gif.github.io`; any other name produces a project URL.
 2. Give Pickle access to that repository at
    <https://github.com/apps/pickle/installations/new>.
-3. Run `./tools/deploy.sh <repo-name>` (omit the name for the root repo).
+3. Run `./tools/deploy.sh <repo-name>` (omit the name to use `seoul-beauty-note`).
 
 Or upload this folder manually: **Add file → Upload files**, commit, then
 **Settings → Pages → Deploy from a branch → main → / (root)**.
@@ -176,14 +192,14 @@ Run it after changes:
 
 ```bash
 python3 tools/shoot.py            # local server
-python3 tools/shoot.py https://okbalybaly0221-gif.github.io   # deployed site
+python3 tools/shoot.py https://seoulbeautynote.com   # deployed site
 ```
 
 ## Things to replace before launch
 
-- [ ] `hello@seoulglowedit.com` → a monitored inbox.
+- [ ] `hello@seoulbeautynote.com` → a monitored inbox.
 - [ ] `GA_ID` → your GA4 Measurement ID.
 - [ ] `ADSENSE_CLIENT` and ad units → after approval.
-- [ ] Custom domain (optional but recommended for AdSense branding) + `set-site-url.py`.
+- [x] Custom domain `seoulbeautynote.com` + `CNAME` (DNS and GitHub Pages still to enable).
 - [ ] Re-check prices, hours and refund limits at the next quarterly review; update the
       “Updated” date and the `UPDATED` constant in `tools/build.py`.

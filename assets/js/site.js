@@ -1,4 +1,4 @@
-/* Seoul Glow Edit — small, dependency-free behaviours.
+/* Seoul Beauty Note — small, dependency-free behaviours.
    - mobile navigation
    - home category filter
    - table-of-contents highlight
@@ -154,7 +154,7 @@
         return;
       }
 
-      var subject = "[Seoul Glow Edit] " + topic;
+      var subject = "[Seoul Beauty Note] " + topic;
       var body = "Name: " + name + "\nEmail: " + from + "\n\n" + message;
       window.location.href = "mailto:" + email +
         "?subject=" + encodeURIComponent(subject) +
