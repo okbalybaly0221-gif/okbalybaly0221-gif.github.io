@@ -16,6 +16,8 @@ import re
 from pathlib import Path
 from string import Template
 
+from lxml import html as LH
+
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
 
@@ -422,6 +424,24 @@ def article_schema(post: dict) -> dict:
     }
 
 
+def faq_schema(body_html: str) -> dict | None:
+    """Build FAQPage data from the <details> blocks already in the article."""
+    fragment = LH.fromstring("<div>" + body_html + "</div>")
+    entries = []
+    for details in fragment.xpath('//div[contains(@class, "faq")]//details'):
+        question = " ".join(t.strip() for t in details.xpath("./summary//text()") if t.strip())
+        answer = " ".join(t.strip() for t in details.xpath("./p//text()") if t.strip())
+        if question and answer:
+            entries.append({
+                "@type": "Question",
+                "name": question,
+                "acceptedAnswer": {"@type": "Answer", "text": answer},
+            })
+    if not entries:
+        return None
+    return {"@type": "FAQPage", "mainEntity": entries}
+
+
 def breadcrumb_schema(items: list[tuple[str, str]]) -> dict:
     return {
         "@type": "BreadcrumbList",
@@ -624,11 +644,15 @@ def build_post(post: dict) -> str:
   </div>
 </main>"""
 
-    jsonld = page_jsonld(
+    schemas = [
         article_schema(post),
         organization_schema(),
         breadcrumb_schema([("Home", "/"), (post["category"], "/posts/" + post["file"])]),
-    )
+    ]
+    faq = faq_schema(prose)
+    if faq:
+        schemas.append(faq)
+    jsonld = page_jsonld(*schemas)
     head_values = dict(
         title=post["title"],
         description=post["desc"],
