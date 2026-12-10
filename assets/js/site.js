@@ -42,15 +42,37 @@
           b.classList.toggle("is-active", b === btn);
           b.setAttribute("aria-pressed", b === btn ? "true" : "false");
         });
+        var visible = 0;
         cards.forEach(function (card) {
           var show = value === "all" || card.getAttribute("data-category").indexOf(value) !== -1;
           card.classList.toggle("is-hidden", !show);
+          if (show) visible += 1;
         });
+        var grid = btn.closest(".section").querySelector(".card-grid");
+        if (grid) grid.classList.toggle("is-single", visible === 1);
       });
     });
   }
 
   /* ---------- Table of contents highlight ---------- */
+  /* ---------- Responsive tables ----------
+     Tag each cell with its column heading so the table can stack into
+     readable blocks on narrow screens without horizontal scrolling. */
+  d.querySelectorAll(".table-wrap table").forEach(function (table) {
+    var headers = Array.prototype.map.call(
+      table.querySelectorAll("thead th"),
+      function (th) { return th.textContent.trim(); }
+    );
+    if (!headers.length) return;
+    table.querySelectorAll("tbody tr").forEach(function (row) {
+      Array.prototype.forEach.call(row.children, function (cell, i) {
+        if (headers[i] && !cell.getAttribute("data-label")) {
+          cell.setAttribute("data-label", headers[i]);
+        }
+      });
+    });
+  });
+
   var tocLinks = d.querySelectorAll(".toc a[href^='#']");
 
   if (tocLinks.length && "IntersectionObserver" in window) {
@@ -100,10 +122,9 @@
 
     var img = new Image();
     img.alt = "Visitor count";
-    img.width = 108;
+    img.width = 70;
     img.height = 20;
     img.referrerPolicy = "no-referrer";
-    img.loading = "lazy";
     img.onload = function () {
       box.hidden = false;
       box.appendChild(img);

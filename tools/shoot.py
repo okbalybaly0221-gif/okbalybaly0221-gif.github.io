@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import functools
 import http.server
+import os
 import socketserver
 import sys
 import threading
@@ -21,6 +22,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "previews"
+ONLY = {n.strip() for n in os.environ.get("SHOOT_ONLY", "").split(",") if n.strip()}
 PAGES = [
     ("home", "/"),
     ("olive-young", "/posts/olive-young-korea-shopping-guide.html"),
@@ -34,8 +36,13 @@ PAGES = [
 ]
 
 
+class QuietHandler(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *args):  # keep the test output readable
+        pass
+
+
 def serve() -> tuple[socketserver.TCPServer, str]:
-    handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(ROOT))
+    handler = functools.partial(QuietHandler, directory=str(ROOT))
     httpd = socketserver.TCPServer(("127.0.0.1", 0), handler)
     port = httpd.server_address[1]
     thread = threading.Thread(target=httpd.serve_forever, daemon=True)
@@ -55,6 +62,8 @@ def main() -> None:
     with sync_playwright() as p:
         browser = p.chromium.launch()
         for name, path in PAGES:
+            if ONLY and name not in ONLY:
+                continue
             for label, viewport in (("desktop", {"width": 1440, "height": 900}),
                                     ("mobile", {"width": 390, "height": 844})):
                 page = browser.new_page(viewport=viewport, device_scale_factor=1)
@@ -64,10 +73,28 @@ def main() -> None:
                 page.on("response", lambda res: problems.append(f"http {res.status}: {res.url}")
                         if res.status >= 400 else None)
                 page.goto(base + path, wait_until="networkidle", timeout=60000)
-                page.wait_for_timeout(1200)
+                page.wait_for_timeout(600)
+                page.add_style_tag(content="html{scroll-behavior:auto !important}")
+                # Scroll through the page so lazy-loaded images are fetched before capture.
+                page.evaluate("""async () => {
+                  const step = Math.round(window.innerHeight * 0.8);
+                  for (let y = 0; y < document.body.scrollHeight; y += step) {
+                    window.scrollTo({top: y, behavior: "instant"});
+                    await new Promise(r => setTimeout(r, 90));
+                  }
+                  window.scrollTo(0, 0);
+                  await new Promise(r => setTimeout(r, 400));
+                  await Promise.all([...document.images].map(img => img.complete ? null : Promise.race([
+                    new Promise(r => { img.onload = img.onerror = r; }),
+                    new Promise(r => setTimeout(r, 2500))
+                  ])));
+                }""")
+                page.wait_for_timeout(500)
+                pending = page.evaluate("() => [...document.images].filter(i => !i.complete).map(i => i.currentSrc || i.src)")
+                if pending:
+                    problems.append(f"{name}-{label}: images not loaded {pending}")
                 page.screenshot(path=str(OUT / f"{name}-{label}.png"), full_page=True)
-                if label == "desktop":
-                    page.screenshot(path=str(OUT / f"{name}-above-the-fold.png"), full_page=False)
+                page.screenshot(path=str(OUT / f"{name}-{label}-fold.png"), full_page=False)
                 page.close()
 
         # Interaction checks: filter + mobile menu + FAQ

@@ -588,6 +588,8 @@ hr {
 
 .card.is-hidden { display: none; }
 
+.card-grid.is-single { grid-template-columns: minmax(0, 680px); justify-content: center; }
+
 .card__media {
   display: block;
   overflow: hidden;
@@ -887,9 +889,9 @@ hr {
 .prose > p:first-of-type::first-letter {
   float: left;
   font-family: var(--serif);
-  font-size: 3.55rem;
-  line-height: .82;
-  padding: .18rem .5rem 0 0;
+  font-size: 3.1rem;
+  line-height: .84;
+  padding: .16rem .42rem 0 0;
   color: var(--terracotta-dark);
   font-weight: 600;
 }
@@ -998,11 +1000,11 @@ hr {
 }
 
 .keyfacts li {
-  display: flex;
-  gap: .6rem;
+  position: relative;
+  display: block;
+  padding: .35rem 0 .35rem 1.25rem;
   font-size: .88rem;
   line-height: 1.55;
-  padding: .35rem 0;
   border-bottom: 1px dashed var(--line-soft);
 }
 
@@ -1010,8 +1012,10 @@ hr {
 
 .keyfacts li::before {
   content: "—";
+  position: absolute;
+  left: 0;
+  top: .35rem;
   color: var(--terracotta);
-  flex: none;
 }
 
 /* Callouts */
@@ -1061,7 +1065,7 @@ hr {
   border-collapse: collapse;
   font-size: .86rem;
   line-height: 1.5;
-  min-width: 560px;
+  min-width: 640px;
 }
 
 .table-wrap caption {
@@ -1078,7 +1082,7 @@ hr {
 
 .table-wrap th,
 .table-wrap td {
-  padding: .8rem 1rem;
+  padding: .72rem .8rem;
   text-align: left;
   vertical-align: top;
   border-bottom: 1px solid var(--line-soft);
@@ -1108,6 +1112,10 @@ hr {
   padding: 1.25rem 1.35rem;
   margin: 0 0 1.5rem;
 }
+
+/* The inline copy exists for phones and tablets; the sidebar copy takes over
+   on desktop so the contents are never shown twice. */
+.toc--inline { display: none; }
 
 .toc h2 {
   font-family: var(--sans);
@@ -1570,6 +1578,7 @@ hr {
   .article-layout { grid-template-columns: 1fr; }
   .sidebar { position: static; }
   .sidebar .toc { display: none; }
+  .toc--inline { display: block; }
 
   .footer-grid { grid-template-columns: 1fr 1fr; }
 }
@@ -1607,6 +1616,65 @@ hr {
 
   .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
   .footer-bottom { flex-direction: column; align-items: flex-start; }
+
+  .author-box { flex-direction: column; }
+
+  /* Stack comparison tables into cards on small screens. */
+  .table-wrap {
+    overflow: visible;
+    border: 0;
+    background: transparent;
+  }
+
+  .table-wrap table {
+    display: block;
+    min-width: 0;
+    font-size: .86rem;
+  }
+
+  .table-wrap thead { display: none; }
+
+  .table-wrap tbody,
+  .table-wrap tr,
+  .table-wrap th,
+  .table-wrap td {
+    display: block;
+    width: auto;
+  }
+
+  .table-wrap tr {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    margin-bottom: .8rem;
+    padding: .2rem 0 .35rem;
+  }
+
+  .table-wrap th,
+  .table-wrap td {
+    border-bottom: 0;
+    padding: .38rem .9rem;
+  }
+
+  .table-wrap tbody th {
+    font-family: var(--serif);
+    font-size: 1.02rem;
+    background: var(--cream-deep);
+    margin-bottom: .3rem;
+    padding: .55rem .9rem;
+  }
+
+  .table-wrap td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: .12rem;
+    font-family: var(--sans);
+    font-size: .6rem;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
 
   .author-box { flex-direction: column; }
 }

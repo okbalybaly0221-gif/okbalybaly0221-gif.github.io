@@ -60,14 +60,14 @@ POSTS = [
         "short_title": "The Olive Young shopping guide",
         "h1": "Olive Young Korea Shopping Guide",
         "subtitle": "Best K-beauty must-buys, instant tax refund and store tips",
-        "desc": ("How to shop Olive Young in Seoul like a local: which store to "
-                 "pick, what is actually worth buying, how the instant tax "
-                 "refund works, and the mistakes that cost tourists money."),
+        "desc": ("How to shop Olive Young in Seoul: which store to pick, what is worth "
+                 "buying, how the instant tax refund works, and the mistakes that cost "
+                 "tourists money."),
         "excerpt": ("A practical walk through Korea's biggest beauty store: the "
                     "Myeongdong flagships, the shelves worth your suitcase "
                     "space, and the five-minute tax refund you should never skip."),
-        "image": "/assets/images/olive-young-aisle.jpg",
-        "image_alt": "A brightly lit cosmetics aisle lined with K-beauty products in a Seoul store",
+        "image": "/assets/images/olive-young-storefront.jpg",
+        "image_alt": "The Olive Young sign above a store entrance in Seoul, with a street vendor awning below",
         "read": "9 min read",
         "toc": [
             ("what-is-olive-young", "What Olive Young actually is"),
@@ -87,14 +87,14 @@ POSTS = [
         "short_title": "Daiso under 5,000 won",
         "h1": "Daiso Korea: What Actually Works Under 5,000 Won",
         "subtitle": "Beauty, travel and souvenir finds worth the suitcase space",
-        "desc": ("A tested-by-research guide to Daiso Korea: the six price tiers, "
-                 "the beauty and travel items that earn their place, what to "
-                 "skip, and how to claim the tax refund at the till."),
+        "desc": ("A practical guide to Daiso Korea: the six price tiers, the beauty and "
+                 "travel finds worth buying, what to skip, and how the tax refund "
+                 "works."),
         "excerpt": ("Daiso is not a 1,000-won store anymore, but the ceiling is "
                     "still 5,000 won. Here is what is genuinely good, what is a "
                     "waste of luggage, and how to buy it tax-free."),
-        "image": "/assets/images/daiso-minis.jpg",
-        "image_alt": "Three small unbranded skincare tubes arranged on a pale marble surface",
+        "image": "/assets/images/daiso-pens.jpg",
+        "image_alt": "Colourful rows of pens and stationery on shelves in a value store",
         "read": "8 min read",
         "toc": [
             ("prices", "How Daiso pricing works"),
@@ -115,14 +115,14 @@ POSTS = [
         "short_title": "Myeongdong or Seongsu?",
         "h1": "Myeongdong vs Seongsu-dong",
         "subtitle": "Where to shop for K-beauty flagships, pop-ups and quiet finds",
-        "desc": ("Myeongdong or Seongsu for K-beauty? Compare the flagships, "
-                 "prices, crowds, services and pop-up culture, with a half-day "
-                 "plan that fits both neighbourhoods into one trip."),
+        "desc": ("Myeongdong or Seongsu for K-beauty? Compare the flagships, prices, "
+                 "crowds, services and pop-ups, with a half-day plan that fits both "
+                 "into one trip."),
         "excerpt": ("One neighbourhood is a 24-hour beauty conveyor belt; the "
                     "other is where brands open their strangest, best-designed "
                     "spaces. Here is how to choose — or do both in a day."),
-        "image": "/assets/images/seongsu-street.jpg",
-        "image_alt": "A quiet Seoul side street with low-rise buildings, parked cars and a few pedestrians",
+        "image": "/assets/images/myeongdong-night.jpg",
+        "image_alt": "Myeongdong at night, with densely packed neon signs and crowds in the street",
         "read": "10 min read",
         "toc": [
             ("quick-answer", "The quick answer"),
@@ -142,9 +142,9 @@ POSTS = [
         "short_title": "Korea tax refund guide",
         "h1": "Korea Tax Refund Guide for Tourists",
         "subtitle": "Olive Young, department stores and airport claims, explained",
-        "desc": ("The 2026 rules in plain English: 15,000 won minimum, the "
-                 "1,000,000 won instant-refund cap, the 5,000,000 won trip "
-                 "limit, and exactly what to do at Incheon airport."),
+        "desc": ("Korea tax refunds in plain English: the 15,000 won minimum, the "
+                 "1,000,000 won instant cap, the 5,000,000 won trip limit, and the "
+                 "airport steps."),
         "excerpt": ("Korea's refund system is generous but fussy: three limits, "
                     "two systems and one passport. This is the version you can "
                     "read in the taxi to the airport."),
@@ -186,9 +186,9 @@ PAGES = [
         "file": "privacy-policy.html",
         "nav": "privacy",
         "title": "Privacy Policy — Seoul Glow Edit",
-        "desc": ("How Seoul Glow Edit handles data: Google Analytics, Google "
-                 "AdSense cookies, the DART cookie, the visitor counter, your "
-                 "rights and how to opt out of personalised advertising."),
+        "desc": ("How Seoul Glow Edit handles data: Google Analytics, AdSense and DART "
+                 "cookies, the visitor counter, your rights and how to opt out of "
+                 "personalised ads."),
         "h1": "Privacy Policy",
         "body": "privacy-policy.body.html",
     },
@@ -236,6 +236,7 @@ HEAD = Template("""<!DOCTYPE html>
 
   <link rel="icon" href="$prefix/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="$prefix/assets/img/logo.svg">
+$extra_head
 
   <!-- Fonts are self-hosted for speed and privacy (SIL Open Font License). -->
   <link rel="preload" href="$prefix/assets/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
@@ -352,9 +353,7 @@ $footer_guides
           <a href="$prefix/privacy-policy.html">Privacy</a>
           <a href="$prefix/terms.html">Terms</a>
           <a href="$prefix/contact.html">Contact</a>
-          <span class="visitors" data-visitor-counter data-site="$site_host" hidden>
-            <span>Visitors</span>
-          </span>
+          <span class="visitors" data-visitor-counter data-site="$site_host" hidden></span>
         </div>
       </div>
     </div>
@@ -442,7 +441,7 @@ def nav_markup(prefix: str, active: str, mobile: bool = False) -> str:
     return "\n".join(lines)
 
 
-def render_shell(prefix: str, active: str, head_values: dict, body: str, footer: str | None = None, robots: str = "index, follow, max-image-preview:large") -> str:
+def render_shell(prefix: str, active: str, head_values: dict, body: str, footer: str | None = None, robots: str = "index, follow, max-image-preview:large", extra_head: str = "") -> str:
     adsense_loader = (
         '  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='
         + ADSENSE_CLIENT + '" crossorigin="anonymous"></script>'
@@ -450,7 +449,8 @@ def render_shell(prefix: str, active: str, head_values: dict, body: str, footer:
         '  <!-- AdSense loader: set ADSENSE_CLIENT in tools/build.py after approval. -->'
     )
     head = HEAD.substitute(prefix=prefix, site_name=SITE_NAME, robots=robots,
-                           ga_id=GA_ID, adsense_loader=adsense_loader, **head_values)
+                           ga_id=GA_ID, adsense_loader=adsense_loader,
+                           extra_head=extra_head, **head_values)
     header = HEADER.substitute(
         prefix=prefix,
         nav_links=nav_markup(prefix, active),
@@ -505,7 +505,8 @@ def build_home() -> str:
         og_image_alt="Seoul Glow Edit — the K-beauty and Seoul shopping edit",
         jsonld=jsonld,
     )
-    return render_shell(".", "home", head_values, body)
+    return render_shell(".", "home", head_values, body,
+                        extra_head='  <link rel="preload" as="image" href="./assets/images/hero-myeongdong.jpg" fetchpriority="high">')
 
 
 def build_post(post: dict) -> str:
@@ -629,7 +630,7 @@ def build_post(post: dict) -> str:
         breadcrumb_schema([("Home", "/"), (post["category"], "/posts/" + post["file"])]),
     )
     head_values = dict(
-        title=post["title"] + " | Seoul Glow Edit",
+        title=post["title"],
         description=post["desc"],
         canonical=canonical,
         og_type="article",

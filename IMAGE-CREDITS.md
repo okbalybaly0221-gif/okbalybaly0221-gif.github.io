@@ -7,13 +7,12 @@ attribution; this file records the source for transparency and for replacing ima
 | File | Pexels photo |
 | --- | --- |
 | `hero-myeongdong.jpg` | https://www.pexels.com/photo/32014924/ |
-| `olive-young-aisle.jpg` | https://www.pexels.com/photo/29709958/ |
-| `olive-young-shelves.jpg` | https://www.pexels.com/photo/3735615/ |
+| `olive-young-storefront.jpg` | https://www.pexels.com/photo/24498509/ |
+| `olive-young-shelves.jpg` | https://www.pexels.com/photo/3735616/ |
 | `sheet-mask-woman.jpg` | https://www.pexels.com/photo/8076172/ |
 | `skincare-serum.jpg` | https://www.pexels.com/photo/9774782/ |
 | `daiso-minis.jpg` | https://www.pexels.com/photo/6690845/ |
 | `daiso-pens.jpg` | https://www.pexels.com/photo/32474662/ |
-| `seongsu-street.jpg` | https://www.pexels.com/photo/31613714/ |
 | `seongsu-cafe.jpg` | https://www.pexels.com/photo/35812899/ |
 | `myeongdong-night.jpg` | https://www.pexels.com/photo/13679285/ |
 | `seoul-alley.jpg` | https://www.pexels.com/photo/40591850/ |

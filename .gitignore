@@ -1,0 +1,5 @@
+# Local preview artifacts and editor files
+previews/*.png
+*.pyc
+__pycache__/
+.DS_Store

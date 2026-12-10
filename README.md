@@ -124,15 +124,30 @@ the `data-mailto-form` attribute.
 
 The repository is intended to be published from the root of the `main` branch.
 
-1. Create a public repository. For a root URL, name it `<username>.github.io`
-   (here: `okbalybaly0221-gif.github.io`); for a project URL, any name works and the site
-   lives under `/<repo>/`.
-2. Push this folder to the repository root.
-3. **Settings → Pages → Build and deployment → Source: Deploy from a branch**, branch
-   `main`, folder `/ (root)`. Save.
-4. Wait for the deployment, then open the URL GitHub shows.
-5. If you use a custom domain, add it in the same screen and update the site URL with
-   `tools/set-site-url.py`.
+### If Pickle's GitHub connection can create repositories
+
+```bash
+./tools/deploy.sh                       # publishes to okbalybaly0221-gif.github.io
+./tools/deploy.sh seoul-glow-edit       # project repo, site lives at /seoul-glow-edit/
+```
+
+The script commits, pushes and enables Pages. For a project repository, run
+`tools/set-site-url.py https://okbalybaly0221-gif.github.io/seoul-glow-edit` first so
+canonical URLs match the subpath.
+
+### If repository creation is blocked (current state)
+
+The connected GitHub App can read public repositories but returned
+`403 Resource not accessible by integration` when asked to create one. In that case:
+
+1. Create an empty **public** repository on GitHub. For a root URL, name it
+   `okbalybaly0221-gif.github.io`; any other name produces a project URL.
+2. Give Pickle access to that repository at
+   <https://github.com/apps/pickle/installations/new>.
+3. Run `./tools/deploy.sh <repo-name>` (omit the name for the root repo).
+
+Or upload this folder manually: **Add file → Upload files**, commit, then
+**Settings → Pages → Deploy from a branch → main → / (root)**.
 
 `.nojekyll` is included so GitHub Pages serves the folder without Jekyll processing.
 
