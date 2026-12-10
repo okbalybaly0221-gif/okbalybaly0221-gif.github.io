@@ -13,7 +13,7 @@ attribution; this file records the source for transparency and for replacing ima
 | `skincare-serum.jpg` | https://www.pexels.com/photo/9774782/ |
 | `daiso-minis.jpg` | https://www.pexels.com/photo/6690845/ |
 | `daiso-pens.jpg` | https://www.pexels.com/photo/32474662/ |
-| `seongsu-cafe.jpg` | https://www.pexels.com/photo/35812899/ |
+| `seongsu-cafe.jpg` | https://www.pexels.com/photo/19271565/ |
 | `myeongdong-night.jpg` | https://www.pexels.com/photo/13679285/ |
 | `seoul-alley.jpg` | https://www.pexels.com/photo/40591850/ |
 | `tax-receipts.jpg` | https://www.pexels.com/photo/4968388/ |

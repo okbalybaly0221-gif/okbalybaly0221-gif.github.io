@@ -121,8 +121,8 @@ POSTS = [
         "excerpt": ("One neighbourhood is a 24-hour beauty conveyor belt; the "
                     "other is where brands open their strangest, best-designed "
                     "spaces. Here is how to choose — or do both in a day."),
-        "image": "/assets/images/myeongdong-night.jpg",
-        "image_alt": "Myeongdong at night, with densely packed neon signs and crowds in the street",
+        "image": "/assets/images/seongsu-cafe.jpg",
+        "image_alt": "Two people sitting at a small orange street-food counter in a Seoul neighbourhood",
         "read": "10 min read",
         "toc": [
             ("quick-answer", "The quick answer"),
