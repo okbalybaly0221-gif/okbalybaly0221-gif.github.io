@@ -21,9 +21,13 @@ attribution; this file records the source for transparency and for replacing ima
 | `incheon-airport.jpg` | https://www.pexels.com/photo/32211619/ |
 | `seoul-skyline.jpg` | https://www.pexels.com/photo/3142005/ |
 | `beauty-store-wood.jpg` | https://www.pexels.com/photo/36722832/ |
+| `sunscreen-tube-hand.jpg` | https://www.pexels.com/photo/1029896/ |
+| `korean-sunscreen-tube.jpg` | https://www.pexels.com/photo/19466165/ (cropped above the brand name) |
 | `assets/img/og-image.jpg` | Derived from `hero-myeongdong.jpg` (Pexels 32014924), overlaid with original type |
 
 Images are illustrative. They do not show the specific stores or products described unless
-the caption says so. No brand-owned press images are used.
+the caption says so. No brand-owned press images are used. `korean-sunscreen-tube.jpg` shows
+a Korean sunscreen tube of the type sold at Olive Young; it is not one of the five products
+reviewed in the sunscreen guide.
 
 Typefaces: **Fraunces** and **Inter**, self-hosted under the SIL Open Font License.

@@ -29,11 +29,26 @@ SITE_HOST = re.sub(r"^https?://", "", SITE_URL).rstrip("/")
 SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
 SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
-             "Daiso finds under 5,000 won, Myeongdong vs Seongsu, and how "
-             "Korea tax refunds actually work.")
+             "Daiso finds under 5,000 won, Myeongdong vs Seongsu, Korean "
+             "sunscreen, and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-10"
+UPDATED = "2026-12-11"
+
+_MONTHS = ["January", "February", "March", "April", "May", "June", "July",
+           "August", "September", "October", "November", "December"]
+
+
+def human_date(iso: str) -> str:
+    """'2026-12-11' -> '11 December 2026'."""
+    y, m, d = iso.split("-")
+    return f"{int(d)} {_MONTHS[int(m) - 1]} {y}"
+
+
+def short_date(iso: str) -> str:
+    """'2026-12-11' -> '11 Dec 2026'."""
+    y, m, d = iso.split("-")
+    return f"{int(d)} {_MONTHS[int(m) - 1][:3]} {y}"
 
 # --------------------------------------------------------------------------
 # Accounts (leave blank until you have them)
@@ -160,6 +175,34 @@ POSTS = [
             ("downtown", "Downtown and airport refunds"),
             ("airport", "At Incheon airport, step by step"),
             ("mistakes", "Mistakes that cost money"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "best-korean-sunscreens-seoul-guide",
+        "file": "best-korean-sunscreens-seoul-guide.html",
+        "category": "Skin Care",
+        "filter": "skincare",
+        "published": "2026-12-11",
+        "title": "Best Korean Sunscreens to Buy in Seoul: Prices, Formulas & the 100 ml Carry-On Rule",
+        "short_title": "Korean sunscreen guide",
+        "h1": "Best Korean Sunscreens to Buy in Seoul",
+        "subtitle": "Five formulas, real won prices, and why the tube you buy here is not the tube sold at home",
+        "desc": ("Korean sunscreen shopping in Seoul: the five formulas worth buying, "
+                 "Olive Young won and dollar prices, how the Korean and US versions "
+                 "differ, and the carry-on and tax refund rules."),
+        "excerpt": ("The one thing visitors buy by the armful. Five formulas, what "
+                    "they cost in won, why the US version is a different product, "
+                    "and the 100 ml rule that decides what flies home."),
+        "image": "/assets/images/sunscreen-tube-hand.jpg",
+        "image_alt": "Two hands squeezing a pale blue tube of cream onto the back of a hand against a pastel yellow background",
+        "read": "10 min read",
+        "toc": [
+            ("why-different", "Why the tube is different"),
+            ("read-label", "How to read the label"),
+            ("five-picks", "Five formulas worth buying"),
+            ("prices", "What a haul costs"),
+            ("carry-on", "1+1 sets and the 100 ml rule"),
             ("faq", "FAQ"),
         ],
     },
@@ -413,7 +456,7 @@ def article_schema(post: dict) -> dict:
         "headline": post["title"],
         "description": post["desc"],
         "image": [absolute(post["image"])],
-        "datePublished": PUBLISHED,
+        "datePublished": post.get("published", PUBLISHED),
         "dateModified": UPDATED,
         "inLanguage": "en",
         "articleSection": post["category"],
@@ -512,7 +555,7 @@ def build_home() -> str:
             <p class="card__cat">{p['category']}</p>
             <h3 class="card__title"><a href="posts/{p['file']}">{html.escape(p['short_title'])}</a></h3>
             <p class="card__excerpt">{html.escape(p['excerpt'])}</p>
-            <p class="card__meta"><span>{p['read']}</span><span>Updated 10 Dec 2026</span></p>
+            <p class="card__meta"><span>{p['read']}</span><span>Updated {short_date(UPDATED)}</span></p>
           </article>""")
     body = body.replace("<!-- LATEST_CARDS -->", "\n".join(latest))
     head_values = dict(
@@ -574,7 +617,7 @@ def build_post(post: dict) -> str:
       <div class="article-meta">
         <span>By <strong>Seoul Beauty Note</strong></span>
         <span class="dot">·</span>
-        <span>Updated <time datetime="{UPDATED}">10 December 2026</time></span>
+        <span>Updated <time datetime="{UPDATED}">{human_date(UPDATED)}</time></span>
         <span class="dot">·</span>
         <span>{post['read']}</span>
         <span class="dot">·</span>
