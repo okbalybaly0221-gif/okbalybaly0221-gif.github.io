@@ -23,6 +23,7 @@ attribution; this file records the source for transparency and for replacing ima
 | `beauty-store-wood.jpg` | https://www.pexels.com/photo/36722832/ |
 | `sunscreen-tube-hand.jpg` | https://www.pexels.com/photo/1029896/ |
 | `korean-sunscreen-tube.jpg` | https://www.pexels.com/photo/19466165/ (cropped above the brand name) |
+| `sunscreen-reapply.jpg` | https://www.pexels.com/photo/9748523/ (centre crop) |
 | `assets/img/og-image.jpg` | Derived from `hero-myeongdong.jpg` (Pexels 32014924), overlaid with original type |
 
 Images are illustrative. They do not show the specific stores or products described unless
