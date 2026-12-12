@@ -1102,6 +1102,9 @@ hr {
 
 .table-wrap tbody th { font-weight: 600; color: var(--ink); }
 
+/* Korean product names break at spaces, not mid-syllable */
+.table-wrap th .muted, .table-wrap td .muted { word-break: keep-all; }
+
 .table-wrap td strong { color: var(--ink); }
 
 /* TOC */
