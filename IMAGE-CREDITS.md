@@ -24,11 +24,15 @@ attribution; this file records the source for transparency and for replacing ima
 | `sunscreen-tube-hand.jpg` | https://www.pexels.com/photo/1029896/ |
 | `korean-sunscreen-tube.jpg` | https://www.pexels.com/photo/19466165/ (cropped above the brand name) |
 | `sunscreen-reapply.jpg` | https://www.pexels.com/photo/9748523/ (centre crop) |
+| `sheet-mask-applying.jpg` | https://www.pexels.com/photo/7622799/ |
+| `cotton-toner-pads.jpg` | https://www.pexels.com/photo/6634658/ |
 | `assets/img/og-image.jpg` | Derived from `hero-myeongdong.jpg` (Pexels 32014924), overlaid with original type |
 
 Images are illustrative. They do not show the specific stores or products described unless
 the caption says so. No brand-owned press images are used. `korean-sunscreen-tube.jpg` shows
 a Korean sunscreen tube of the type sold at Olive Young; it is not one of the five products
-reviewed in the sunscreen guide.
+reviewed in the sunscreen guide. `sheet-mask-applying.jpg` illustrates how a sheet mask is
+applied and `cotton-toner-pads.jpg` shows plain cotton rounds, not one of the toner pads
+reviewed in the sheet mask guide.
 
 Typefaces: **Fraunces** and **Inter**, self-hosted under the SIL Open Font License.

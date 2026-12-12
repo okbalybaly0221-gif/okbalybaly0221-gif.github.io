@@ -29,11 +29,12 @@ SITE_HOST = re.sub(r"^https?://", "", SITE_URL).rstrip("/")
 SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
 SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
-             "Daiso finds under 5,000 won, Myeongdong vs Seongsu, Korean "
-             "sunscreen, and how Korea tax-refund rules actually work.")
+             "Korean sheet masks and toner pads, Daiso finds under 5,000 won, "
+             "Myeongdong vs Seongsu, Korean sunscreen, and how Korea tax-refund "
+             "rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-11"
+UPDATED = "2026-12-12"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -203,6 +204,33 @@ POSTS = [
             ("five-picks", "Five formulas worth buying"),
             ("prices", "What a haul costs"),
             ("carry-on", "1+1 sets and the 100 ml rule"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "best-korean-sheet-masks-toner-pads-seoul",
+        "file": "best-korean-sheet-masks-toner-pads-seoul.html",
+        "category": "Skin Care",
+        "filter": "skincare",
+        "published": "2026-12-12",
+        "title": "Best Korean Sheet Masks & Toner Pads to Buy in Seoul: Olive Young Favorites, Prices & Packing Tips",
+        "short_title": "Sheet masks & toner pads",
+        "h1": "Best Korean Sheet Masks & Toner Pads to Buy in Seoul",
+        "subtitle": "Olive Young favourites, real won prices, and how to pack a mask haul that still fits the cabin rules",
+        "desc": ("Korean sheet masks and toner pads in Seoul: the five Olive Young "
+                 "favourites worth buying, won and dollar prices per use, the 15,000 "
+                 "won tax refund, and the 100 ml carry-on rule."),
+        "excerpt": ("Sheet mask or toner pad? Five Olive Young favourites, what they "
+                    "cost per use, and the packing rules that decide what flies home "
+                    "in your cabin bag."),
+        "image": "/assets/images/sheet-mask-applying.jpg",
+        "image_alt": "A woman pressing a thin white sheet mask smooth across her cheek and jaw",
+        "read": "10 min read",
+        "toc": [
+            ("aisle", "Why the aisle mixes both"),
+            ("five-picks", "Five things worth buying"),
+            ("rules", "Smart buying rules"),
+            ("packing", "Packing and flight rules"),
             ("faq", "FAQ"),
         ],
     },
