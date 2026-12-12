@@ -29,9 +29,9 @@ SITE_HOST = re.sub(r"^https?://", "", SITE_URL).rstrip("/")
 SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
 SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
-             "Korean sheet masks and toner pads, Daiso finds under 5,000 won, "
-             "Myeongdong vs Seongsu, Korean sunscreen, and how Korea tax-refund "
-             "rules actually work.")
+             "Korean lip tints and cushion foundations, sheet masks and toner pads, "
+             "Daiso finds under 5,000 won, Myeongdong vs Seongsu, Korean sunscreen, "
+             "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
 UPDATED = "2026-12-12"
@@ -231,6 +231,34 @@ POSTS = [
             ("five-picks", "Five things worth buying"),
             ("rules", "Smart buying rules"),
             ("packing", "Packing and flight rules"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "best-korean-lip-tints-cushions-seoul",
+        "file": "best-korean-lip-tints-cushions-seoul.html",
+        "category": "Makeup",
+        "filter": "makeup",
+        "published": "2026-12-12",
+        "title": "Best Korean Lip Tints & Cushion Foundations to Buy in Seoul: Olive Young Favorites, Prices & Shade Tips",
+        "short_title": "Lip tints & cushions",
+        "h1": "Best Korean Lip Tints & Cushion Foundations to Buy in Seoul",
+        "subtitle": "Five Olive Young picks, real won prices, and how to read a cushion shade before you pay",
+        "desc": ("Korean lip tints and cushions in Seoul: the five Olive Young picks worth "
+                 "buying, won and dollar prices per gram, how to read 19C, 21N and 23N, "
+                 "tester hygiene, the 15,000 won refund and the 100 ml carry-on rule."),
+        "excerpt": ("The two things visitors carry home from the makeup floor: a liquid "
+                    "tint and a cushion. Five picks, what they cost per gram, and the "
+                    "shade system that decides whether the cushion works."),
+        "image": "/assets/images/lip-tint-flatlay.jpg",
+        "image_alt": "Lip tint sample vials and their caps arranged in a loose circle on a pale pink surface",
+        "read": "9 min read",
+        "toc": [
+            ("shelf-tags", "How the shelf tag works"),
+            ("five-picks", "Five picks, with won prices"),
+            ("shades", "Reading a cushion shade"),
+            ("tester", "Testers, till and refund"),
+            ("packing", "What flies home"),
             ("faq", "FAQ"),
         ],
     },
