@@ -28,6 +28,8 @@ attribution; this file records the source for transparency and for replacing ima
 | `cotton-toner-pads.jpg` | https://www.pexels.com/photo/6634658/ |
 | `lip-tint-flatlay.jpg` | https://www.pexels.com/photo/7256139/ |
 | `makeup-compact-flatlay.jpg` | https://www.pexels.com/photo/7256102/ |
+| `hair-serum-dropper.jpg` | https://www.pexels.com/photo/28994394/ (16:9 crop) |
+| `hair-wash-lather.jpg` | https://www.pexels.com/photo/5241036/ (16:9 crop) |
 | `assets/img/og-image.jpg` | Derived from `hero-myeongdong.jpg` (Pexels 32014924), overlaid with original type |
 
 Images are illustrative. They do not show the specific stores or products described unless
@@ -38,6 +40,9 @@ applied and `cotton-toner-pads.jpg` shows plain cotton rounds, not one of the to
 reviewed in the sheet mask guide. `lip-tint-flatlay.jpg` shows unbranded lip tint sample
 vials and `makeup-compact-flatlay.jpg` shows an unbranded foundation bottle, lip product
 and powder compact; neither is one of the products reviewed in the lip tint and cushion
-guide (which covers liquid tints and a cushion compact, not a powder compact).
+guide (which covers liquid tints and a cushion compact, not a powder compact). `hair-serum-dropper.jpg`
+shows a dropper held above long hair and `hair-wash-lather.jpg` shows bare hands lathering
+shampoo into wet hair; neither is one of the products reviewed in the hair care and scalp care
+guide, and no brand labels or logos appear in either.
 
 Typefaces: **Fraunces** and **Inter**, self-hosted under the SIL Open Font License.

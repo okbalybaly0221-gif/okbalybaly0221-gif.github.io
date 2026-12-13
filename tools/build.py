@@ -29,12 +29,13 @@ SITE_HOST = re.sub(r"^https?://", "", SITE_URL).rstrip("/")
 SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
 SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
-             "Korean lip tints and cushion foundations, sheet masks and toner pads, "
-             "Daiso finds under 5,000 won, Myeongdong vs Seongsu, Korean sunscreen, "
-             "and how Korea tax-refund rules actually work.")
+             "Korean hair care and scalp care, lip tints and cushion foundations, "
+             "sheet masks and toner pads, Daiso finds under 5,000 won, "
+             "Myeongdong vs Seongsu, Korean sunscreen, and how Korea tax-refund "
+             "rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-12"
+UPDATED = "2026-12-13"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -259,6 +260,37 @@ POSTS = [
             ("shades", "Reading a cushion shade"),
             ("tester", "Testers, till and refund"),
             ("packing", "What flies home"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "best-korean-hair-care-scalp-care-seoul",
+        "file": "best-korean-hair-care-scalp-care-seoul.html",
+        "category": "Hair Care",
+        "filter": "haircare",
+        "published": "2026-12-13",
+        "title": "Korean Hair Care & Scalp Care to Buy in Seoul: Olive Young Best-Sellers, Prices & Carry-On Tips",
+        "short_title": "Hair & scalp care",
+        "h1": "Korean Hair Care & Scalp Care to Buy in Seoul",
+        "subtitle": "Six Olive Young best-sellers, real won prices, and which bottles fly and which get checked",
+        "desc": ("Korean hair care and scalp care in Seoul: six Olive Young best-sellers "
+                 "including UNOVE, Labo-H and Aromatica, won and dollar prices per 100 ml, "
+                 "what the hair-loss labels mean, the 15,000 won refund and the 100 ml "
+                 "carry-on rule."),
+        "excerpt": ("The hair aisle nobody plans for: the treatment Korea has bought for "
+                    "five years straight, the shampoo behind the scalp claim, and the two "
+                    "bottles small enough to fly in your cabin bag."),
+        "image": "/assets/images/hair-serum-dropper.jpg",
+        "image_alt": "A hand holding a glass dropper above a section of long red hair",
+        "read": "10 min read",
+        "toc": [
+            ("aisle", "How the hair floor works"),
+            ("awards", "What the 2026 awards say"),
+            ("six-picks", "Six picks, with won prices"),
+            ("routine", "The three-step routine"),
+            ("scalp", "Scalp claims, decoded"),
+            ("haul", "What a haul costs"),
+            ("packing", "Cabin bag or checked?"),
             ("faq", "FAQ"),
         ],
     },
