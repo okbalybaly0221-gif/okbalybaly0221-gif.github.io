@@ -30,6 +30,8 @@ attribution; this file records the source for transparency and for replacing ima
 | `makeup-compact-flatlay.jpg` | https://www.pexels.com/photo/7256102/ |
 | `hair-serum-dropper.jpg` | https://www.pexels.com/photo/28994394/ (16:9 crop) |
 | `hair-wash-lather.jpg` | https://www.pexels.com/photo/5241036/ (16:9 crop) |
+| `serum-dropper-bottle.jpg` | https://www.pexels.com/photo/cosmetic-containers-on-gray-textile-8101534/ — Polina Kovaleva, Pexels License (16:9 crop). illustrative(예시 이미지, 리뷰 제품 아님) |
+| `barrier-cream-jars.jpg` | https://www.pexels.com/photo/top-view-of-cream-jars-6690232/ — Tara Winstead, Pexels License (16:9 crop). illustrative(예시 이미지, 리뷰 제품 아님) |
 | `assets/img/og-image.jpg` | Derived from `hero-myeongdong.jpg` (Pexels 32014924), overlaid with original type |
 
 Images are illustrative. They do not show the specific stores or products described unless
@@ -43,6 +45,6 @@ and powder compact; neither is one of the products reviewed in the lip tint and 
 guide (which covers liquid tints and a cushion compact, not a powder compact). `hair-serum-dropper.jpg`
 shows a dropper held above long hair and `hair-wash-lather.jpg` shows bare hands lathering
 shampoo into wet hair; neither is one of the products reviewed in the hair care and scalp care
-guide, and no brand labels or logos appear in either.
+guide, and no brand labels or logos appear in either. `serum-dropper-bottle.jpg` shows an unbranded serum bottle with a blank label and `barrier-cream-jars.jpg` shows two unbranded jars of cream; neither is one of the products reviewed in the serums, ampoules and barrier creams guide, and no brand labels or logos appear in either.
 
 Typefaces: **Fraunces** and **Inter**, self-hosted under the SIL Open Font License.

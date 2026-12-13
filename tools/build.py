@@ -294,6 +294,37 @@ POSTS = [
             ("faq", "FAQ"),
         ],
     },
+    {
+        "slug": "best-korean-serums-barrier-creams-seoul",
+        "file": "best-korean-serums-barrier-creams-seoul.html",
+        "category": "Skin Care",
+        "filter": "skincare",
+        "published": "2026-12-13",
+        "title": "Best Korean Serums, Ampoules & Barrier Creams to Buy in Seoul: Olive Young Favorites, Prices & Packing Tips",
+        "short_title": "Serums & barrier creams",
+        "h1": "Best Korean Serums, Ampoules & Barrier Creams to Buy in Seoul",
+        "subtitle": "Six Olive Young favourites, real won prices, and the order that makes them work",
+        "desc": ("Korean serums, ampoules and barrier creams in Seoul: the six Olive Young "
+                 "favourites behind the 2026 awards, won prices per 100 ml, the toner-serum-cream "
+                 "order, what 미백 and 주름개선 labels mean, the 15,000 won refund and the "
+                 "100 ml carry-on rule."),
+        "excerpt": ("The shelf that decides whether the rest of your routine works: Korea's "
+                    "number-one serum, the PDRN bottle behind the glass-skin look, and two barrier "
+                    "creams — with won prices and the order to use them."),
+        "image": "/assets/images/serum-dropper-bottle.jpg",
+        "image_alt": "A glass serum bottle with a white dropper cap and a blank white label against a pale wall in hard sunlight",
+        "read": "10 min read",
+        "toc": [
+            ("aisle", "How the shelf is organised"),
+            ("awards", "What the 2026 awards say"),
+            ("six-picks", "Six picks, with won prices"),
+            ("routine", "Toner, serum, cream"),
+            ("labels", "Reading the label"),
+            ("haul", "What a haul costs"),
+            ("packing", "Cabin bag or checked?"),
+            ("faq", "FAQ"),
+        ],
+    },
 ]
 
 PAGES = [
