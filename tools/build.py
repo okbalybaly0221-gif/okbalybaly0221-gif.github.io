@@ -29,13 +29,13 @@ SITE_HOST = re.sub(r"^https?://", "", SITE_URL).rstrip("/")
 SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
 SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
-             "Korean hair care and scalp care, lip tints and cushion foundations, "
-             "sheet masks and toner pads, Daiso finds under 5,000 won, "
-             "Myeongdong vs Seongsu, Korean sunscreen, and how Korea tax-refund "
-             "rules actually work.")
+             "Korean cleansing oils, balms and low-pH cleansers, hair care and scalp "
+             "care, lip tints and cushion foundations, sheet masks and toner pads, "
+             "Daiso finds under 5,000 won, Myeongdong vs Seongsu, Korean sunscreen, "
+             "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-13"
+UPDATED = "2026-12-14"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -320,6 +320,37 @@ POSTS = [
             ("six-picks", "Six picks, with won prices"),
             ("routine", "Toner, serum, cream"),
             ("labels", "Reading the label"),
+            ("haul", "What a haul costs"),
+            ("packing", "Cabin bag or checked?"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "best-korean-cleansers-double-cleansing-seoul",
+        "file": "best-korean-cleansers-double-cleansing-seoul.html",
+        "category": "Skin Care",
+        "filter": "skincare",
+        "published": "2026-12-14",
+        "title": "Best Korean Cleansing Oils, Balms & Foam Cleansers to Buy in Seoul: Olive Young Favorites, Prices & Double-Cleansing Tips",
+        "short_title": "Cleansing oils & balms",
+        "h1": "Best Korean Cleansing Oils, Balms & Foam Cleansers to Buy in Seoul",
+        "subtitle": "Six Olive Young picks, real won prices, and the two-step order that decides whether they work",
+        "desc": ("Korean cleansing in Seoul: the six Olive Young cleansing oils, balms, "
+                 "foams and milks worth buying, won prices per 100 ml, double cleansing "
+                 "in the right order, what 약산성 and 유화 mean, the 15,000 won refund "
+                 "and the 100 ml carry-on rule."),
+        "excerpt": ("The shelf visitors understand least: Korea's number-one foam, the oil "
+                    "that has won for eight years straight, and a pore treatment that is "
+                    "not a face wash — with won prices and the order to use them."),
+        "image": "/assets/images/cleansing-oil-texture.jpg",
+        "image_alt": "A pool of golden cleansing oil beaded with air bubbles on a white surface",
+        "read": "10 min read",
+        "toc": [
+            ("aisle", "How the cleansing floor works"),
+            ("awards", "What the 2026 awards say"),
+            ("six-picks", "Six picks, with won prices"),
+            ("method", "Oil first, foam second"),
+            ("labels", "Reading the box"),
             ("haul", "What a haul costs"),
             ("packing", "Cabin bag or checked?"),
             ("faq", "FAQ"),
