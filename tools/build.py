@@ -29,6 +29,7 @@ SITE_HOST = re.sub(r"^https?://", "", SITE_URL).rstrip("/")
 SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
 SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
+             "Incheon airport duty free versus city prices, "
              "Korean cleansing oils, balms and low-pH cleansers, hair care and scalp "
              "care, lip tints and cushion foundations, sheet masks and toner pads, "
              "Daiso finds under 5,000 won, Myeongdong vs Seongsu, Korean sunscreen, "
@@ -353,6 +354,39 @@ POSTS = [
             ("labels", "Reading the box"),
             ("haul", "What a haul costs"),
             ("packing", "Cabin bag or checked?"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "incheon-airport-duty-free-vs-olive-young",
+        "file": "incheon-airport-duty-free-vs-olive-young.html",
+        "category": "Shopping Guides",
+        "filter": "shopping",
+        "published": "2026-12-14",
+        "title": "Incheon Airport Duty-Free vs. Olive Young: Where Should Tourists Buy K-Beauty in Seoul?",
+        "short_title": "Airport duty free or Olive Young?",
+        "h1": "Incheon Airport Duty-Free vs. Olive Young",
+        "subtitle": "Three products priced both ways, the collection counters and cut-offs, and the sealed-bag rule that decides what flies home",
+        "desc": ("Duty free or Olive Young? Sulwhasoo, Laneige and Torriden priced both ways, "
+                 "the 2026 Incheon operator change, online order cut-offs and collection counters, "
+                 "the 5-8% instant tax refund, and the sealed-bag rule for liquids over 100 ml."),
+        "excerpt": ("The airport and the city are not the same shop with different prices. "
+                    "Three products priced both ways, the counters and cut-offs nobody tells you, "
+                    "and the bag that decides whether a 200 ml bottle flies."),
+        "image": "/assets/images/shopping-bags-street.jpg",
+        "image_alt": "A shopper in a brown coat holding plain paper shopping bags on a city street",
+        "read": "11 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("what-changed", "What changed at Incheon"),
+            ("two-systems", "Two kinds of tax-free"),
+            ("prices", "Priced both ways"),
+            ("where-duty-free", "Where duty free wins"),
+            ("where-olive-young", "Where Olive Young wins"),
+            ("brand-map", "The brand map"),
+            ("pickup", "Cut-offs and counters"),
+            ("steb", "The 100 ml rule"),
+            ("scenarios", "Three trips, three lists"),
             ("faq", "FAQ"),
         ],
     },
