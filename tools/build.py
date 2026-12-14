@@ -342,8 +342,8 @@ POSTS = [
         "excerpt": ("The shelf visitors understand least: Korea's number-one foam, the oil "
                     "that has won for eight years straight, and a pore treatment that is "
                     "not a face wash — with won prices and the order to use them."),
-        "image": "/assets/images/cleansing-oil-texture.jpg",
-        "image_alt": "A pool of golden cleansing oil beaded with air bubbles on a white surface",
+        "image": "/assets/images/foam-cleanser-face.jpg",
+        "image_alt": "A woman with white cleansing foam across her face, massaging it in while looking into a mirror",
         "read": "10 min read",
         "toc": [
             ("aisle", "How the cleansing floor works"),
