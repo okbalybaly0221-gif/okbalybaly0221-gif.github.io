@@ -30,6 +30,7 @@ PAGES = [
     ("myeongdong-seongsu", "/posts/myeongdong-vs-seongsu-kbeauty-shopping.html"),
     ("tax-refund", "/posts/korea-tax-refund-guide-tourists.html"),
     ("sunscreen", "/posts/best-korean-sunscreens-seoul-guide.html"),
+    ("hongdae-gangnam-hannam", "/posts/hongdae-gangnam-hannam-kbeauty-shopping.html"),
     ("about", "/about.html"),
     ("contact", "/contact.html"),
     ("privacy", "/privacy-policy.html"),
