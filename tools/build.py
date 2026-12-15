@@ -30,13 +30,14 @@ SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
 SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "Incheon airport duty free versus city prices, "
+             "Korean fragrance houses and body care, "
              "Korean cleansing oils, balms and low-pH cleansers, hair care and scalp "
              "care, lip tints and cushion foundations, sheet masks and toner pads, "
              "Daiso finds under 5,000 won, Myeongdong vs Seongsu, Korean sunscreen, "
              "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-14"
+UPDATED = "2026-12-15"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -387,6 +388,38 @@ POSTS = [
             ("pickup", "Cut-offs and counters"),
             ("steb", "The 100 ml rule"),
             ("scenarios", "Three trips, three lists"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "korean-fragrance-hand-creams-body-care-seoul",
+        "file": "korean-fragrance-hand-creams-body-care-seoul.html",
+        "category": "Shopping Guides",
+        "filter": "shopping",
+        "published": "2026-12-15",
+        "title": "Korean Fragrance, Hand Creams & Body Care to Buy in Seoul: Tamburins, Nonfiction, Granhand & Olive Young Favorites",
+        "short_title": "Korean fragrance & body care",
+        "h1": "Korean Fragrance, Hand Creams & Body Care to Buy in Seoul",
+        "subtitle": "Tamburins, Nonfiction and Granhand priced side by side, the Olive Young body shelf that beats them all on value, and the two 100 ml rules that decide what flies home",
+        "desc": ("Korean fragrance and body care in Seoul: Tamburins, Nonfiction and Granhand "
+                 "priced per 100 ml, the 2026 Olive Young body and hand award winners with real "
+                 "won prices, free engraving, the 15,000 won tax refund, the 100 ml carry-on rule "
+                 "and the separate 100 ml perfume allowance."),
+        "excerpt": ("Three houses that look alike in photographs and are nothing alike in price: "
+                    "from ₩350 a millilitre to ₩3,900, the hand cream that costs ₩7,500 per 100 ml "
+                    "and the one that costs ₩107,000, and the two luggage rules nobody plans for."),
+        "image": "/assets/images/perfume-bottle-blank-label.jpg",
+        "image_alt": "A clear glass perfume bottle with a blank tan label and a rose-gold cap on a plain white surface",
+        "read": "12 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("three-houses", "Three houses, three jobs"),
+            ("prices", "What it all costs"),
+            ("olive-young", "The Olive Young body shelf"),
+            ("testing", "How to smell things"),
+            ("gifts", "Gifting, engraving, tax refund"),
+            ("packing", "Two 100 ml rules"),
+            ("haul", "Three lists, three budgets"),
             ("faq", "FAQ"),
         ],
     },
