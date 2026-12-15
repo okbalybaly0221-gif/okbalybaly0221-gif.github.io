@@ -423,6 +423,38 @@ POSTS = [
             ("faq", "FAQ"),
         ],
     },
+    {
+        "slug": "hongdae-gangnam-hannam-kbeauty-shopping",
+        "file": "hongdae-gangnam-hannam-kbeauty-shopping.html",
+        "category": "Shopping Guides",
+        "filter": "shopping",
+        "published": "2026-12-15",
+        "title": "Hongdae, Gangnam & Hannam-dong K-Beauty Shopping Guide: Where to Shop Beyond Myeongdong and Seongsu",
+        "short_title": "Hongdae, Gangnam or Hannam?",
+        "h1": "Hongdae, Gangnam & Hannam-dong: Where to Shop K-Beauty Beyond Myeongdong",
+        "subtitle": "Three districts, three jobs, one subway map — the stores that exist today, their hours and exits, and what each district is actually good for",
+        "desc": ("K-beauty shopping in Hongdae, Gangnam, Sinsa and Hannam-dong: address, hours "
+                 "and station exits for Olive Young Town stores, CHICOR, Tamburins, Nonfiction and "
+                 "Aesop, three price baskets, the tax refund rules and two half-day plans."),
+        "excerpt": ("Beyond Myeongdong there are three districts with different jobs: one cheap "
+                    "and open late, one holding every flagship, and one street of fragrance houses "
+                    "that shuts at 20:30. Here is where each one starts and stops."),
+        "image": "/assets/images/unlabeled-pump-bottle-tray.jpg",
+        "image_alt": "A plain white pump bottle with a blank label lying on a black tray beside green leaves and a piece of driftwood",
+        "read": "11 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("three-districts", "What each district is"),
+            ("hongdae", "Hongdae"),
+            ("gangnam", "Gangnam, Sinsa and Dosan"),
+            ("hannam", "Hannam-dong"),
+            ("compare", "Hours, exits and refunds"),
+            ("haul", "What a haul costs"),
+            ("refund", "Tax refund at the till"),
+            ("plan", "Two plans that fit"),
+            ("faq", "FAQ"),
+        ],
+    },
 ]
 
 PAGES = [
