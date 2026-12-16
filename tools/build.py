@@ -489,6 +489,40 @@ POSTS = [
             ("faq", "FAQ"),
         ],
     },
+    {
+        "slug": "korean-pharmacy-skincare-guide-seoul",
+        "file": "korean-pharmacy-skincare-guide-seoul.html",
+        "category": "Skin Care",
+        "filter": "skincare",
+        "published": "2026-12-16",
+        "title": "Korean Pharmacy Skincare Guide: Best OTC Creams, Scar Gels & PDRN Finds in Seoul (Prices, Names & Carry-On Tips)",
+        "short_title": "Korean pharmacy skincare guide",
+        "h1": "Korean Pharmacy Skincare Guide: OTC Creams, Scar Gels & PDRN Finds in Seoul",
+        "subtitle": "Seven pharmacy-counter products with real won prices, the box words that separate medicine from cosmetic, and how to shop with no Korean",
+        "desc": ("Korean pharmacy skincare in Seoul: Acnon, Aclean, Noscarna, Rejuvenex, "
+                 "D-Panthenol, Melatoning and Madecassol priced in won, the box words that "
+                 "separate cosmetic, quasi-drug and OTC medicine, Namdaemun versus Myeongdong "
+                 "pharmacies, pharmacy Tax Free and the 100 ml carry-on rule."),
+        "excerpt": ("The second stop after Olive Young: seven creams and gels from the pharmacy "
+                    "counter — the red-spot dabber, the scar gel, the PDRN medicine and the "
+                    "PDRN cosmetic — with won prices, the box words that matter and the "
+                    "pharmacy phrases that get you served."),
+        "image": "/assets/images/pharmacist-pharmacy-counter.jpg",
+        "image_alt": "A pharmacist in a white coat and red scarf standing in front of shelves of medicine boxes in a pharmacy",
+        "read": "11 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("categories", "Cosmetic, quasi-drug or medicine"),
+            ("prices", "Why the price changes at every door"),
+            ("picks", "Seven pharmacy picks, with won prices"),
+            ("rejuall", "Rejuvenex vs Dr. Reju-All"),
+            ("asking", "How to shop without Korean"),
+            ("baskets", "Three baskets, three budgets"),
+            ("refund", "The till: Tax Free and your passport"),
+            ("packing", "What flies: tubes and the 100 ml rule"),
+            ("faq", "FAQ"),
+        ],
+    },
 ]
 
 PAGES = [
