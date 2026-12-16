@@ -32,12 +32,13 @@ SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "Incheon airport duty free versus city prices, "
              "Korean fragrance houses and body care, "
              "Korean cleansing oils, balms and low-pH cleansers, hair care and scalp "
-             "care, lip tints and cushion foundations, sheet masks and toner pads, "
+             "care, lip tints and cushion foundations, eye makeup, eyeshadow palettes "
+             "and blush, sheet masks and toner pads, "
              "Daiso finds under 5,000 won, Myeongdong vs Seongsu, Korean sunscreen, "
              "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-15"
+UPDATED = "2026-12-16"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -452,6 +453,39 @@ POSTS = [
             ("haul", "What a haul costs"),
             ("refund", "Tax refund at the till"),
             ("plan", "Two plans that fit"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "best-korean-eye-makeup-eyeshadow-blush-seoul",
+        "file": "best-korean-eye-makeup-eyeshadow-blush-seoul.html",
+        "category": "Makeup",
+        "filter": "makeup",
+        "published": "2026-12-16",
+        "title": "Best Korean Eye Makeup, Eyeshadow Palettes, Mascara & Blush to Buy in Seoul: Olive Young Favorites, Prices & Shade Tips",
+        "short_title": "Eye makeup, palettes & blush",
+        "h1": "Best Korean Eye Makeup, Eyeshadow & Blush to Buy in Seoul",
+        "subtitle": "Eight 2026 Olive Young award picks, real won prices, the tone codes behind the numbers, and which formulas fly in your cabin bag",
+        "desc": ("Korean eye makeup and blush in Seoul: the 2026 Olive Young award winners — "
+                 "eyeshadow palettes from WAKEMAKE, CLIO and Dasique, mascara, brow pencils and "
+                 "cream blush — priced in won, how to read palette numbers and tone words, "
+                 "the 15,000 won tax refund and the 100 ml carry-on rule."),
+        "excerpt": ("The eye wall is where a whole Korean look costs less than a cushion "
+                    "refill: three 2026 award-winning palettes, a mascara set that is cheaper "
+                    "than one tube, a 1.5 mm brow pencil and two cream blushes — with won "
+                    "prices and the tone words behind the numbers."),
+        "image": "/assets/images/makeup-flatlay-brushes.jpg",
+        "image_alt": "A flat lay of makeup brushes, a cream blush pan and a pressed powder compact on a beige background",
+        "read": "11 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("awards", "What the 2026 awards say"),
+            ("shelf-codes", "Numbers, tone words and shelf tags"),
+            ("picks", "Eight picks, with won prices"),
+            ("routine", "Base, shade, line, curl"),
+            ("haul", "Three baskets, three budgets"),
+            ("refund", "The till: ₩15,000 and your passport"),
+            ("packing", "What flies: 100 ml or powder"),
             ("faq", "FAQ"),
         ],
     },
