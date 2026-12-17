@@ -30,7 +30,8 @@ SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
 SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "Incheon airport duty free versus city prices, "
-             "Korean fragrance houses and body care, "
+             "Korean fragrance houses and body care, Korean pharmacy skincare, "
+             "personal color analysis and skin scans, "
              "Korean cleansing oils, balms and low-pH cleansers, hair care and scalp "
              "care, lip tints and cushion foundations, eye makeup, eyeshadow palettes "
              "and blush, sheet masks and toner pads, "
@@ -38,7 +39,7 @@ SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-16"
+UPDATED = "2026-12-17"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -520,6 +521,40 @@ POSTS = [
             ("baskets", "Three baskets, three budgets"),
             ("refund", "The till: Tax Free and your passport"),
             ("packing", "What flies: tubes and the 100 ml rule"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "personal-color-skin-analysis-seoul",
+        "file": "personal-color-skin-analysis-seoul.html",
+        "category": "Shopping Guides",
+        "filter": "shopping",
+        "published": "2026-12-17",
+        "title": "Personal Color Analysis, Skin Scans & Custom Foundation in Seoul: Prices, English Bookings & How to Shop Your Season",
+        "short_title": "Personal color & skin scans",
+        "h1": "Personal Color Analysis, Skin Scans & Custom Foundation in Seoul",
+        "subtitle": "What is free at Olive Young, what ₩88,000 to ₩200,000 buys at a studio, and how to turn a season into an Olive Young shelf list",
+        "desc": ("Personal color analysis and skin scans in Seoul: the free Olive Young "
+                 "services in Seongsu, studio prices at COLORIZE, COCORY and Mood Collect, "
+                 "HERA Custom Match at Amore Yongsan, what the 12 Korean tones mean and "
+                 "how to shop them at Olive Young."),
+        "excerpt": ("Five doors, five products: the free 30-minute color draping at Olive "
+                    "Young Seongsu, the ₩88,000 studio session, the ₩200,000 hour with an "
+                    "interpreter, and a foundation mixed to your measured tone — with the "
+                    "words that carry a result onto the shelf."),
+        "image": "/assets/images/hero-personal-color-swatching.jpg",
+        "image_alt": "A smiling woman holding an open colour fan deck beside her face in a warmly lit room",
+        "read": "12 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("four-doors", "Five doors, five products"),
+            ("olive-young", "Olive Young Seongsu"),
+            ("studios", "What ₩88,000 to ₩200,000 buys"),
+            ("custom-base", "Custom foundation and scalp bars"),
+            ("reading-result", "Reading the result"),
+            ("prep", "Before you sit down"),
+            ("bookings", "Booking as a foreigner"),
+            ("route", "One Seongsu morning"),
             ("faq", "FAQ"),
         ],
     },
