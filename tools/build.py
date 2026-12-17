@@ -60,7 +60,7 @@ def short_date(iso: str) -> str:
 # Accounts (leave blank until you have them)
 # --------------------------------------------------------------------------
 # GA4 Measurement ID, e.g. "G-ABC123XYZ4". Analytics loads only when set.
-GA_ID = ""
+GA_ID = "G-1WKYRJ38XT"
 # AdSense publisher ID, e.g. "ca-pub-1234567890123456". The loader is added
 # to every page only when set; ad units still go in the .ad-slot divs.
 ADSENSE_CLIENT = ""
