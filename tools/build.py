@@ -558,6 +558,39 @@ POSTS = [
             ("faq", "FAQ"),
         ],
     },
+    {
+        "slug": "seoul-hair-salon-head-spa-guide",
+        "file": "seoul-hair-salon-head-spa-guide.html",
+        "category": "Hair Care",
+        "filter": "haircare",
+        "published": "2026-12-17",
+        "title": "Seoul Hair Salon & Korean Head Spa Guide: Cuts, Perms, 15-Step Scalp Treatments, Prices & English Booking",
+        "short_title": "Seoul hair salons & head spa",
+        "h1": "Seoul Hair Salon & Korean Head Spa Guide",
+        "subtitle": "Cuts, perms and 15-step scalp treatments priced in won, with the Myeongdong and Gangnam branches that book in English",
+        "desc": ("A practical guide to Seoul hair salons and Korean head spas: why the menu "
+                 "price is not the final price, what a 15-step scalp treatment includes, "
+                 "JUNO HAIR, Park Jun Beauty Lab, Eco Jardin, LEEKAJA and SOONSIKI prices "
+                 "and hours, the Korean words for each cut and perm, and the three ways "
+                 "to book as a foreigner."),
+        "excerpt": ("The number on the wall is not the number you pay: length surcharges, "
+                    "designer ranks and a legally required itemised total. Six salons and a "
+                    "Seongsu scalp clinic priced in won, from ₩88,000 to ₩270,000, with the "
+                    "Korean words that get you the cut you want."),
+        "image": "/assets/images/hero-korean-head-spa.jpg",
+        "image_alt": "A therapist's hands cradling a woman's head during a scalp massage in a warm-lit treatment room",
+        "read": "12 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("price-menu", "How the menu is built"),
+            ("head-spa", "What a 15-step head spa is"),
+            ("salons", "Six salons, priced and checked"),
+            ("vocabulary", "The words that get you the cut"),
+            ("booking", "Three ways to book"),
+            ("prep", "Before you sit down"),
+            ("faq", "FAQ"),
+        ],
+    },
 ]
 
 PAGES = [
