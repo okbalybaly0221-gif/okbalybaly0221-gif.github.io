@@ -30,6 +30,7 @@ SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
 SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "Incheon airport duty free versus city prices, "
+             "Korean at-home beauty devices such as Medicube AGE-R, "
              "Korean fragrance houses and body care, Korean pharmacy skincare, "
              "personal color analysis and skin scans, "
              "Korean cleansing oils, balms and low-pH cleansers, hair care and scalp "
@@ -39,7 +40,7 @@ SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-17"
+UPDATED = "2026-12-18"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -588,6 +589,41 @@ POSTS = [
             ("vocabulary", "The words that get you the cut"),
             ("booking", "Three ways to book"),
             ("prep", "Before you sit down"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "korean-beauty-devices-seoul-guide",
+        "file": "korean-beauty-devices-seoul-guide.html",
+        "category": "Skin Care",
+        "filter": "skincare",
+        "published": "2026-12-18",
+        "title": "Korean At-Home Beauty Devices Buying Guide in Seoul: Medicube AGE-R Prices, Olive Young vs Duty Free, Tax Refund & Flight Rules",
+        "short_title": "Korean beauty devices buying guide",
+        "h1": "Korean At-Home Beauty Devices Buying Guide in Seoul",
+        "subtitle": "Medicube AGE-R priced five ways, where to try them in Seongsu, and the tax-refund and lithium-battery rules that decide what flies home",
+        "desc": ("Korean at-home beauty devices in Seoul: Medicube AGE-R Booster Pro X2, "
+                 "Booster Glow, Mini Plus, High Focus Shot Plus and Ultra Tune 40.68 "
+                 "priced at Olive Young, Medicube flagships and duty free, where to try "
+                 "them, USB-C charging and voltage, the 1,000,000 won tax refund cap "
+                 "and the lithium-battery flight rules."),
+        "excerpt": ("The souvenir of the moment is a wand: five Medicube AGE-R devices "
+                    "priced five different ways, two Seongsu showrooms where you can try "
+                    "them first, the 1,000,000 won refund cliff, and why every battery "
+                    "in them flies in the cabin."),
+        "image": "/assets/images/hero-korean-beauty-device.jpg",
+        "image_alt": "A woman holding a white hand-held facial skincare device against her cheek in warm indoor light",
+        "read": "12 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("lineup", "The AGE-R lineup, decoded"),
+            ("tech", "What the technologies actually do"),
+            ("try", "Where to try before you buy"),
+            ("channels", "Four ways to buy, priced side by side"),
+            ("refund", "Tax refund on a ₩369,000 device"),
+            ("battery", "USB-C, voltage and the flight home"),
+            ("phrases", "What to say at the counter"),
+            ("warranty", "Not a medical device — and the warranty question"),
             ("faq", "FAQ"),
         ],
     },
