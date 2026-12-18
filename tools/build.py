@@ -30,6 +30,7 @@ SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
 SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "Incheon airport duty free versus city prices, "
+             "Korean inner beauty, collagen and wellness supplements, "
              "Korean at-home beauty devices such as Medicube AGE-R, "
              "Korean fragrance houses and body care, Korean pharmacy skincare, "
              "personal color analysis and skin scans, "
@@ -624,6 +625,43 @@ POSTS = [
             ("battery", "USB-C, voltage and the flight home"),
             ("phrases", "What to say at the counter"),
             ("warranty", "Not a medical device — and the warranty question"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "korean-inner-beauty-collagen-supplements-seoul",
+        "file": "korean-inner-beauty-collagen-supplements-seoul.html",
+        "category": "Shopping Guides",
+        "filter": "shopping",
+        "published": "2026-12-18",
+        "title": "Korean Inner Beauty, Collagen & Wellness Supplements Guide in Seoul: Olive Young Awards, Prices, Daiso & Flight Rules",
+        "short_title": "Korean inner beauty & supplements guide",
+        "h1": "Korean Inner Beauty, Collagen & Wellness Supplements Guide in Seoul",
+        "subtitle": "Olive Young's award-winning multivitamins, probiotics, collagen and slimming jellies priced in won, with Daiso's 5,000-won shelf and the carry-on rules that decide what flies home",
+        "desc": ("Korean inner beauty and wellness supplements in Seoul: health functional "
+                 "food versus general food, the 2026 Olive Young Awards winners "
+                 "(Orthomol Immun, Lacto-Fit Gold, Melamate gummies, Ownist collagen, "
+                 "BB Lab collagen, Coleology Cutting Jelly, Meta Green Slim Up) priced "
+                 "on 18 December 2026, Daiso's 5,000-won shelf, tax refunds and "
+                 "the liquid carry-on rules."),
+        "excerpt": ("Two labels, one shelf: what Korea's health functional food mark really "
+                    "covers, what the 2026 Olive Young Awards winners cost per day, why "
+                    "melatonin gummies are candy here, and how many collagen sticks fit "
+                    "in the 1-litre airport bag."),
+        "image": "/assets/images/hero-inner-beauty-supplements.jpg",
+        "image_alt": "A blank white supplement bottle lying on a beige surface with pink capsules and spilled powder beside it",
+        "read": "12 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("labels", "Health functional food vs general food"),
+            ("awards", "2026 Olive Young Awards winners & prices"),
+            ("collagen", "Collagen: powder or liquid"),
+            ("slimming", "The slimming shelf, decoded"),
+            ("where", "Olive Young vs Daiso vs pharmacy"),
+            ("baskets", "Three baskets at three budgets"),
+            ("flight", "Carry-on rules & customs"),
+            ("phrases", "What to say at the counter"),
+            ("safety", "Not medicine: who should ask first"),
             ("faq", "FAQ"),
         ],
     },
