@@ -41,7 +41,7 @@ SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-18"
+UPDATED = "2026-12-19"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -662,6 +662,40 @@ POSTS = [
             ("flight", "Carry-on rules & customs"),
             ("phrases", "What to say at the counter"),
             ("safety", "Not medicine: who should ask first"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "seoul-nail-salon-gel-nails-guide",
+        "file": "seoul-nail-salon-gel-nails-guide.html",
+        "category": "Makeup",
+        "filter": "makeup",
+        "published": "2026-12-19",
+        "title": "Seoul Nail Salon & Korean Gel Nails Guide: Prices, Removal Fees, English Booking & Olive Young Press-Ons",
+        "short_title": "Seoul nail salons & gel nails",
+        "h1": "Seoul Nail Salon & Korean Gel Nails Guide",
+        "subtitle": "One-colour gel by neighbourhood, the removal fee nobody quotes, the words for syrup and cat-eye, and the Olive Young press-ons that skip the salon",
+        "desc": ("Seoul nail salons and Korean gel nails: one-colour gel prices by "
+                 "neighbourhood (Hongdae, Myeongdong, Seongsu, Sinsa, Apgujeong), "
+                 "same-salon versus other-salon removal fees, monthly art and "
+                 "extension prices, Korean gel vocabulary, English booking through "
+                 "Creatrip and Trazy, Olive Young press-on prices and flight rules."),
+        "excerpt": ("A ₩40,000 gel set becomes ₩60,000 the moment another salon has "
+                    "to take it off. One-colour prices by neighbourhood, the removal "
+                    "fee nobody quotes, the Korean words for syrup and cat-eye, and "
+                    "the Olive Young press-ons that skip the chair entirely."),
+        "image": "/assets/images/hero-gel-nail-uv-lamp.jpg",
+        "image_alt": "A hand resting inside a blue-lit UV/LED nail lamp while gel polish cures",
+        "read": "12 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("price-map", "What gel nails cost by neighbourhood"),
+            ("final-bill", "Why the menu price is not the final bill"),
+            ("styles", "The Korean gel vocabulary"),
+            ("booking", "English booking: Creatrip, Trazy, Naver"),
+            ("press-ons", "Olive Young press-ons compared"),
+            ("visit", "In the chair, and on the flight home"),
+            ("phrases", "What to say at the desk"),
             ("faq", "FAQ"),
         ],
     },
