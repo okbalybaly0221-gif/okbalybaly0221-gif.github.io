@@ -65,7 +65,7 @@ def short_date(iso: str) -> str:
 GA_ID = "G-1WKYRJ38XT"
 # AdSense publisher ID, e.g. "ca-pub-1234567890123456". The loader is added
 # to every page only when set; ad units still go in the .ad-slot divs.
-ADSENSE_CLIENT = ""
+ADSENSE_CLIENT = "ca-pub-1506833048445598"
 
 NAV = [
     ("Olive Young", "/posts/olive-young-korea-shopping-guide.html", "olive"),
