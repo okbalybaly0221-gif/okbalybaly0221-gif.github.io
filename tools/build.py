@@ -32,7 +32,8 @@ SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "Incheon airport duty free versus city prices, "
              "Korean inner beauty, collagen and wellness supplements, "
              "Korean at-home beauty devices such as Medicube AGE-R, "
-             "Korean fragrance houses and body care, Korean pharmacy skincare, "
+             "the Olive Young sale calendar and tax refund tricks, Korean fragrance houses "
+             "and body care, Korean pharmacy skincare, "
              "personal color analysis and skin scans, "
              "Korean cleansing oils, balms and low-pH cleansers, hair care and scalp "
              "care, lip tints and cushion foundations, eye makeup, eyeshadow palettes "
@@ -41,7 +42,7 @@ SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-19"
+UPDATED = "2026-12-20"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -696,6 +697,42 @@ POSTS = [
             ("press-ons", "Olive Young press-ons compared"),
             ("visit", "In the chair, and on the flight home"),
             ("phrases", "What to say at the desk"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "olive-young-sale-calendar-savings-guide",
+        "file": "olive-young-sale-calendar-savings-guide.html",
+        "category": "Shopping Guides",
+        "filter": "shopping",
+        "published": "2026-12-20",
+        "title": "Olive Young Sale Calendar & Savings Guide (2027): Big Sales, Today's Specials, Coupons & Tax Refund Tips",
+        "short_title": "Olive Young sale calendar & savings guide",
+        "h1": "Olive Young Sale Calendar & Savings Guide (2027)",
+        "subtitle": "The four big sale weeks, the deals between them, how to read a 1+1 tag, and the tax refund that stacks on top",
+        "desc": ("Olive Young sale calendar for 2027: the four O.Y SALE weeks in "
+                 "March, June, September and December, confirmed 2025-2026 dates, "
+                 "Black Friday, Today's Special, Olive Day and Olive Young Pick, "
+                 "how to read 1+1 and set tags per 100 ml, which deals tourists can "
+                 "use without a Korean phone number, and instant tax refund examples."),
+        "excerpt": ("The sale calendar is steadier than it looks: four seven-day O.Y "
+                    "SALE weeks, a November Black Friday and an Awards month in December. "
+                    "Here are the real 2026 dates, what 2027 should look like, and "
+                    "which discounts a visitor can actually use."),
+        "image": "/assets/images/hero-olive-young-sale-bags.jpg",
+        "image_alt": "Red and black paper shopping bags arranged around a black tag reading SALE 50% on a dark background",
+        "read": "12 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("calendar", "The O.Y SALE calendar, 2025–2027"),
+            ("other-deals", "The other sales between the big four"),
+            ("sale-week", "What a sale week actually does"),
+            ("tags", "Reading the tag and the unit price"),
+            ("tourist-savings", "What a visitor can actually use"),
+            ("tax-refund", "Stacking the tax refund"),
+            ("seoul-vs-global", "Seoul shelf vs Olive Young Global"),
+            ("sale-tips", "Sale-week playbook and mistakes"),
+            ("phrases", "What to say at the counter"),
             ("faq", "FAQ"),
         ],
     },
