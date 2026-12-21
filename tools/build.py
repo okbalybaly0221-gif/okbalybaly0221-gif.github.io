@@ -31,6 +31,7 @@ SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
 SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "Incheon airport duty free versus city prices, "
              "Korean inner beauty, collagen and wellness supplements, "
+             "Korean pimple patches and acne spot treatments, "
              "Korean at-home beauty devices such as Medicube AGE-R, "
              "the Olive Young sale calendar and tax refund tricks, Korean fragrance houses "
              "and body care, Korean pharmacy skincare, "
@@ -42,7 +43,7 @@ SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-20"
+UPDATED = "2026-12-21"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -732,6 +733,42 @@ POSTS = [
             ("tax-refund", "Stacking the tax refund"),
             ("seoul-vs-global", "Seoul shelf vs Olive Young Global"),
             ("sale-tips", "Sale-week playbook and mistakes"),
+            ("phrases", "What to say at the counter"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "best-korean-acne-pimple-patches-spot-treatments-seoul",
+        "file": "best-korean-acne-pimple-patches-spot-treatments-seoul.html",
+        "category": "Skin Care",
+        "filter": "skincare",
+        "published": "2026-12-21",
+        "title": "Korean Pimple Patches & Acne Spot Treatments Guide in Seoul: Olive Young vs Daiso vs Pharmacy (Prices & Patch Types)",
+        "short_title": "Korean pimple patches & spot treatments",
+        "h1": "Korean Pimple Patches & Acne Spot Treatments in Seoul",
+        "subtitle": "Four patch types matched to the spot, real won prices per patch at Olive Young and Daiso, and the pharmacy creams that need no prescription",
+        "desc": ("Korean pimple patches and acne spot treatments in Seoul: hydrocolloid, "
+                 "ultra-thin, tea-tree and microneedle patches priced per patch at Olive Young "
+                 "and Daiso, the pharmacy counter's OTC creams (Acnon, Aclean and others), the "
+                 "quasi-drug versus cosmetic label, and the tax refund and carry-on rules."),
+        "excerpt": ("A patch costs less than a coffee and does one job: cover a spot while it "
+                    "heals. Four patch types, the real won price per patch at Olive Young and "
+                    "Daiso, and the pharmacy creams that need no prescription — plus the rules "
+                    "for makeup, microneedles and the flight home."),
+        "image": "/assets/images/hero-korean-pimple-patch.jpg",
+        "image_alt": "Close-up of a cheek with a round beige spot patch printed with the words I'm not my skin",
+        "read": "12 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("patch-types", "Four patch types, matched to the spot"),
+            ("box-labels", "Cosmetic, quasi-drug or medicine"),
+            ("olive-young", "Olive Young: the shelf behind the award"),
+            ("daiso", "Daiso: the ₩1,000–₩3,000 shelf"),
+            ("price-per-patch", "Price per patch, compared"),
+            ("pharmacy", "The pharmacy counter: OTC spot creams"),
+            ("channels", "Olive Young vs Daiso vs pharmacy"),
+            ("method", "Wearing it: makeup, microneedles, removal"),
+            ("refund-flight", "Tax refund and the flight home"),
             ("phrases", "What to say at the counter"),
             ("faq", "FAQ"),
         ],
