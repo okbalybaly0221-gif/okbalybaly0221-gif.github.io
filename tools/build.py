@@ -30,6 +30,7 @@ SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
 SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "Incheon airport duty free versus city prices, "
+             "Korean pore care, exfoliants, sebum softeners and blackhead treatments, "
              "Korean inner beauty, collagen and wellness supplements, "
              "Korean pimple patches and acne spot treatments, "
              "Korean at-home beauty devices such as Medicube AGE-R, "
@@ -43,7 +44,7 @@ SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-21"
+UPDATED = "2026-12-22"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -769,6 +770,40 @@ POSTS = [
             ("channels", "Olive Young vs Daiso vs pharmacy"),
             ("method", "Wearing it: makeup, microneedles, removal"),
             ("refund-flight", "Tax refund and the flight home"),
+            ("phrases", "What to say at the counter"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "best-korean-pore-care-exfoliants-blackheads-seoul",
+        "file": "best-korean-pore-care-exfoliants-blackheads-seoul.html",
+        "category": "Skin Care",
+        "filter": "skincare",
+        "published": "2026-12-22",
+        "title": "Korean Pore Care, Exfoliants & Blackhead Treatments Guide in Seoul: Olive Young Best-Sellers, Prices, AHA/BHA/PHA & Daiso Finds",
+        "short_title": "Korean pore care & exfoliants",
+        "h1": "Korean Pore Care, Exfoliants & Blackhead Treatments in Seoul",
+        "subtitle": "Sebum softeners, AHA/BHA/PHA, clay masks and pads — what each one does, what Olive Young and Daiso charge on 22 December 2026, and how to use them without stripping your skin",
+        "desc": ("Korean pore care and exfoliants in Seoul: sebum softeners, AHA, BHA, "
+                 "PHA and LHA exfoliants, enzyme powders, peeling gels, clay masks and pore "
+                 "pads priced at Olive Young and Daiso on 22 December 2026, how to build a "
+                 "routine without over-exfoliating, the 100 ml carry-on rule and tax refunds."),
+        "excerpt": ("Blackheads, sebum filaments and a shiny T-zone are the top complaints on "
+                    "the Korean shelf. Eight kinds of pore product, what Olive Young and "
+                    "Daiso actually charge, and how to use them without irritating your skin."),
+        "image": "/assets/images/hero-korean-pore-clay-mask.jpg",
+        "image_alt": "A woman with a headband brushing a white clay mask onto her cheek and nose",
+        "read": "12 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("pore-facts", "What pores do — and what no product can change"),
+            ("exfoliant-types", "Eight pore products, compared"),
+            ("olive-young", "Olive Young: pore best-sellers and prices"),
+            ("daiso", "Daiso: the ₩500–₩5,000 pore shelf"),
+            ("price-table", "Price and value, compared"),
+            ("routine", "A safe routine without over-exfoliating"),
+            ("blackheads", "Blackheads, nose strips and extraction"),
+            ("refund-flight", "Tax refund and the 100 ml carry-on rule"),
             ("phrases", "What to say at the counter"),
             ("faq", "FAQ"),
         ],
