@@ -29,6 +29,7 @@ SITE_HOST = re.sub(r"^https?://", "", SITE_URL).rstrip("/")
 SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
 SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
+             "Korean makeup brushes, puffs and beauty tools, "
              "Incheon airport duty free versus city prices, "
              "Korean pore care, exfoliants, sebum softeners and blackhead treatments, "
              "Korean inner beauty, collagen and wellness supplements, "
@@ -44,7 +45,7 @@ SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-22"
+UPDATED = "2026-12-23"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -804,6 +805,45 @@ POSTS = [
             ("routine", "A safe routine without over-exfoliating"),
             ("blackheads", "Blackheads, nose strips and extraction"),
             ("refund-flight", "Tax refund and the 100 ml carry-on rule"),
+            ("phrases", "What to say at the counter"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "best-korean-makeup-brushes-puffs-tools-seoul",
+        "file": "best-korean-makeup-brushes-puffs-tools-seoul.html",
+        "category": "Makeup",
+        "filter": "makeup",
+        "published": "2026-12-23",
+        "title": "Korean Makeup Brushes, Puffs & Beauty Tools Guide in Seoul: Olive Young (Fillimilli), Daiso vs. Piccasso (Prices & Carry-On Tips)",
+        "short_title": "Korean makeup brushes, puffs & beauty tools",
+        "h1": "Korean Makeup Brushes, Puffs & Beauty Tools in Seoul",
+        "subtitle": "Foundation spatulas, cushion puffs, eye brushes and lash curlers — what the 2026 Olive Young Awards winners cost at Olive Young, Daiso and Piccasso, and how to carry them home",
+        "desc": ("Korean makeup brushes, puffs and beauty tools in Seoul: Fillimilli, "
+                 "The Tool Lab and Piccasso foundation spatulas, cushion puffs, eye brushes "
+                 "and eyelash curlers priced at Olive Young and Daiso on 23 December 2026, "
+                 "brush cleansers, the hygiene and replacement schedule, tax refunds and "
+                 "carry-on rules for sharp tools and liquids."),
+        "excerpt": ("A foundation spatula, a five-piece eye set, a wet puff and a heated "
+                    "curler — Korea's whole makeup-tool shelf costs less than a bottle of "
+                    "serum. Real won prices at Olive Young, Daiso and Piccasso, how to clean "
+                    "it all, and what airport security will and will not accept."),
+        "image": "/assets/images/hero-korean-makeup-brushes.jpg",
+        "image_alt": "Four pink-handled makeup brushes and a pink lip applicator arranged flat on a pale neutral surface",
+        "read": "12 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("tool-types", "The five tools worth buying in Seoul"),
+            ("awards", "The 2026 Olive Young Awards: beauty tools"),
+            ("spatulas", "Foundation spatulas and flat base brushes"),
+            ("puffs", "Cushion puffs, sponges and blenders"),
+            ("eye-brushes", "Eye, brow and lip brushes"),
+            ("curlers", "Eyelash curlers: heated or manual"),
+            ("cleansing", "Brush cleansers and quick-dry sponges"),
+            ("price-table", "Prices compared"),
+            ("channels", "Olive Young vs Daiso vs Piccasso"),
+            ("hygiene", "Cleaning, hygiene and replacement schedule"),
+            ("refund-flight", "Tax refund, sharp tools and the flight home"),
             ("phrases", "What to say at the counter"),
             ("faq", "FAQ"),
         ],
