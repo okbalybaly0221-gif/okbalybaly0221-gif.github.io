@@ -29,6 +29,7 @@ SITE_HOST = re.sub(r"^https?://", "", SITE_URL).rstrip("/")
 SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
 SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
+             "Korean hair styling tools, curling irons and hair rollers, "
              "Korean makeup brushes, puffs and beauty tools, "
              "Incheon airport duty free versus city prices, "
              "Korean pore care, exfoliants, sebum softeners and blackhead treatments, "
@@ -45,7 +46,7 @@ SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-23"
+UPDATED = "2026-12-24"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -844,6 +845,45 @@ POSTS = [
             ("channels", "Olive Young vs Daiso vs Piccasso"),
             ("hygiene", "Cleaning, hygiene and replacement schedule"),
             ("refund-flight", "Tax refund, sharp tools and the flight home"),
+            ("phrases", "What to say at the counter"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "korean-hair-styling-tools-curling-irons-seoul",
+        "file": "korean-hair-styling-tools-curling-irons-seoul.html",
+        "category": "Hair Care",
+        "filter": "haircare",
+        "published": "2026-12-24",
+        "title": "Korean Hair Styling Tools & Curling Irons Guide in Seoul: Vodana, Hair Rollers, Voltage & Flight Rules",
+        "short_title": "Korean hair styling tools & curling irons",
+        "h1": "Korean Hair Styling Tools & Curling Irons in Seoul",
+        "subtitle": "Vodana curling irons, Unix flat irons, wave stylers and ₩1,000 Daiso rollers priced in won — with the 100–240 V labels, the styling fixers that hold it all, and the cordless-battery rule that decides what flies home",
+        "desc": ("Korean hair styling tools in Seoul: Vodana Glam Wave curling irons, "
+                 "Glow Wave and Air Volume stylers, Unix free-voltage flat irons, "
+                 "Daiso heat-conductive rollers and USB rollers, Fillimilli and Chahong "
+                 "rollers, 2026 Olive Young hair-styling award fixers and no-sebum "
+                 "powders priced on 24 December 2026, with 220 V plugs, 100–240 V "
+                 "checking, warranty, tax refund and the lithium-battery flight ban."),
+        "excerpt": ("Korea styles hair with a Vodana curling iron, a ₩1,000 heat roller and a "
+                    "spray the salon uses. Real won prices for the irons, wave stylers and rollers, "
+                    "the 100–240 V label to look for, and the cordless battery that security will "
+                    "not let you board."),
+        "image": "/assets/images/hero-korean-hair-styling-curling-iron.jpg",
+        "image_alt": "A woman winding a section of long copper-red hair around a black curling iron against a muted green background",
+        "read": "13 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("tool-types", "The styling tools worth buying in Seoul"),
+            ("awards", "The 2026 Olive Young Awards: hair styling"),
+            ("curling-irons", "Curling irons and flat irons: Vodana and Unix"),
+            ("wave-and-volume", "Wave irons, air stylers and root tools"),
+            ("rollers", "Hair rollers, bangs rollers and the Daiso shelf"),
+            ("fixers", "Sprays, curl essences, hair sticks and no-sebum powder"),
+            ("price-table", "Prices compared"),
+            ("channels", "Olive Young vs Daiso vs duty free and the brand mall"),
+            ("voltage", "Voltage, plugs, warranty and the KC mark"),
+            ("refund-flight", "Tax refund, lithium batteries and the flight home"),
             ("phrases", "What to say at the counter"),
             ("faq", "FAQ"),
         ],
