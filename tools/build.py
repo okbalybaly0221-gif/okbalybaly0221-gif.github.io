@@ -29,6 +29,7 @@ SITE_HOST = re.sub(r"^https?://", "", SITE_URL).rstrip("/")
 SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
 SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
+             "Korean lip balms, lip masks, lip oils and winter lip care, "
              "Korean hair styling tools, curling irons and hair rollers, "
              "Korean makeup brushes, puffs and beauty tools, "
              "Incheon airport duty free versus city prices, "
@@ -46,7 +47,7 @@ SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-24"
+UPDATED = "2026-12-25"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -884,6 +885,44 @@ POSTS = [
             ("channels", "Olive Young vs Daiso vs duty free and the brand mall"),
             ("voltage", "Voltage, plugs, warranty and the KC mark"),
             ("refund-flight", "Tax refund, lithium batteries and the flight home"),
+            ("phrases", "What to say at the counter"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "best-korean-lip-balms-masks-oils-seoul",
+        "file": "best-korean-lip-balms-masks-oils-seoul.html",
+        "category": "Skin Care",
+        "filter": "skincare",
+        "published": "2026-12-25",
+        "title": "Best Korean Lip Balms, Lip Masks & Lip Oils to Buy in Seoul: Olive Young, Daiso & Winter Prices",
+        "short_title": "Korean lip balms, lip masks & lip oils",
+        "h1": "Best Korean Lip Balms, Lip Masks & Lip Oils to Buy in Seoul",
+        "subtitle": "Torriden, Bringgreen and Laneige from the 2026 Olive Young Awards, dermatology-house sticks, ₩1,000 Daiso balms and pharmacy lip cream — priced in won, with the winter routine and the 100 ml carry-on rule",
+        "desc": ("Korean lip care in Seoul: the 2026 Olive Young Awards lip-care winners "
+                 "(Torriden, Bringgreen, Laneige, Uriage), lip balms, lip essences, "
+                 "overnight lip masks, lip oils and scrubs priced at Olive Young, Daiso "
+                 "and pharmacies on 25 December 2026, fragrance-free picks, a winter "
+                 "routine for chapped lips, tax refunds and the 100 ml carry-on rule."),
+        "excerpt": ("Winter in Seoul strips lips faster than any other season: the Korean "
+                    "kit is a night jar, a tube essence and an oil, and most of it costs "
+                    "₩1,000 to ₩15,000. The 2026 awards winners, ₩3,000 Daiso masks, "
+                    "pharmacy lip cream and what actually heals flakes."),
+        "image": "/assets/images/hero-korean-lip-balm.jpg",
+        "image_alt": "Close-up of a woman about to apply a plain pink lip balm stick to her lips",
+        "read": "13 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("types", "Five lip-care formats, matched to the problem"),
+            ("awards", "The 2026 Olive Young Awards: lip care"),
+            ("olive-young", "Olive Young: what to buy and what it costs"),
+            ("oils", "Lip oils and glosses that still condition"),
+            ("daiso", "Daiso: the ₩1,000–₩3,000 lip shelf"),
+            ("pharmacy", "The pharmacy counter: balms that behave like treatment"),
+            ("routine", "A winter lip routine that actually heals flakes"),
+            ("price-table", "Prices compared"),
+            ("channels", "Olive Young vs Daiso vs pharmacy vs duty free"),
+            ("refund-flight", "Tax refund and the 100 ml carry-on rule"),
             ("phrases", "What to say at the counter"),
             ("faq", "FAQ"),
         ],
