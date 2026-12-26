@@ -29,6 +29,7 @@ SITE_HOST = re.sub(r"^https?://", "", SITE_URL).rstrip("/")
 SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
 SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
+             "Korean toners, milky toners, first essences and mist toners, "
              "Korean lip balms, lip masks, lip oils and winter lip care, "
              "Korean hair styling tools, curling irons and hair rollers, "
              "Korean makeup brushes, puffs and beauty tools, "
@@ -47,7 +48,7 @@ SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-25"
+UPDATED = "2026-12-26"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -922,6 +923,44 @@ POSTS = [
             ("routine", "A winter lip routine that actually heals flakes"),
             ("price-table", "Prices compared"),
             ("channels", "Olive Young vs Daiso vs pharmacy vs duty free"),
+            ("refund-flight", "Tax refund and the 100 ml carry-on rule"),
+            ("phrases", "What to say at the counter"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "best-korean-toners-essences-seoul",
+        "file": "best-korean-toners-essences-seoul.html",
+        "category": "Skin Care",
+        "filter": "skincare",
+        "published": "2026-12-26",
+        "title": "Best Korean Toners & First Essences to Buy in Seoul: Hydrating, Milky & Soothing Picks (Olive Young, Daiso & Winter Prices)",
+        "short_title": "Korean toners, milky toners & first essences",
+        "h1": "Best Korean Toners & First Essences to Buy in Seoul",
+        "subtitle": "Round Lab Dokdo, Torriden Dive-In and Anua Heartleaf from the 2026 Olive Young Awards, Laneige's milky Cream Skin, fermented first essences and ₩5,000 Daiso toners — priced in won, with the winter layering routine and the 100 ml carry-on rule",
+        "desc": ("Korean toners and first essences in Seoul: the 2026 Olive Young Awards "
+                 "toner and mist winners (d'Alba, Round Lab Dokdo, Bioheal BOH, Anua PDRN), "
+                 "hydrating, milky, soothing and mist toners plus fermented first essences "
+                 "from IOPE, Su:m37, Hera, Missha and COSRX, ₩5,000 Daiso toners, "
+                 "prices checked on 26 December 2026, tax refunds and the 100 ml carry-on rule."),
+        "excerpt": ("Seoul winter starts with one layer: a watery wipe-off toner, a milky cream "
+                    "toner or a fermented first essence. The 2026 award winners, what Olive Young "
+                    "and Daiso charge in won per 10ml, and how to layer toner without stripping your skin."),
+        "image": "/assets/images/hero-korean-toner-cotton-pad.jpg",
+        "image_alt": "A woman in a white headband pressing a round cotton pad to her cheek in a bright bathroom",
+        "read": "13 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("types", "Five toner families, matched to your skin"),
+            ("awards", "The 2026 Olive Young Awards: toner and mist"),
+            ("olive-young", "Olive Young: hydrating and soothing toners"),
+            ("milky", "Milky toners and cream toners"),
+            ("first-essence", "First essences: the ferment step before toner"),
+            ("mist", "Mists and spray toners"),
+            ("daiso", "Daiso: the ₩5,000 toner shelf"),
+            ("routine", "How to layer toner in a Seoul winter routine"),
+            ("price-table", "Prices compared"),
+            ("channels", "Olive Young vs Daiso vs Global vs duty free"),
             ("refund-flight", "Tax refund and the 100 ml carry-on rule"),
             ("phrases", "What to say at the counter"),
             ("faq", "FAQ"),
