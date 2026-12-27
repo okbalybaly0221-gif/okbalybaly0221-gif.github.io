@@ -28,7 +28,8 @@ SITE_URL = "https://seoulbeautynote.com"
 SITE_HOST = re.sub(r"^https?://", "", SITE_URL).rstrip("/")
 SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
-SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
+SITE_DESC = ("An independent Seoul shopping edit: Korean eye creams, retinal eye serums "
+             "and hydrogel eye patches, Olive Young must-buys, "
              "Korean toners, milky toners, first essences and mist toners, "
              "Korean lip balms, lip masks, lip oils and winter lip care, "
              "Korean hair styling tools, curling irons and hair rollers, "
@@ -48,7 +49,7 @@ SITE_DESC = ("An independent Seoul shopping edit: Olive Young must-buys, "
              "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-26"
+UPDATED = "2026-12-27"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -959,6 +960,47 @@ POSTS = [
             ("mist", "Mists and spray toners"),
             ("daiso", "Daiso: the ₩5,000 toner shelf"),
             ("routine", "How to layer toner in a Seoul winter routine"),
+            ("price-table", "Prices compared"),
+            ("channels", "Olive Young vs Daiso vs Global vs duty free"),
+            ("refund-flight", "Tax refund and the 100 ml carry-on rule"),
+            ("phrases", "What to say at the counter"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "best-korean-eye-creams-patches-seoul",
+        "file": "best-korean-eye-creams-patches-seoul.html",
+        "category": "Skin Care",
+        "filter": "skincare",
+        "published": "2026-12-27",
+        "title": "Best Korean Eye Creams, Retinal Eye Serums & Hydrogel Eye Patches to Buy in Seoul: Olive Young, Daiso & Winter Prices",
+        "short_title": "Korean eye creams, retinal serums & eye patches",
+        "h1": "Best Korean Eye Creams, Retinal Eye Serums & Hydrogel Eye Patches to Buy in Seoul",
+        "subtitle": "Beauty of Joseon's retinal serum, AHC's full-face eye cream, Eucerin, Aestura and Goodal at Olive Young, hydrogel patches from ₩187 a pair and a ₩1,000–₩5,000 Daiso eye shelf — priced in won, with the winter routine and the 100 ml carry-on rule",
+        "desc": ("Korean eye creams, retinal eye serums and hydrogel eye patches in Seoul: "
+                 "the 2026 Olive Young Awards eye-care picture, retinal picks (Beauty of Joseon, "
+                 "Some By Mi, Aestura, SKIN1004, VT), daily and full-face creams (AHC Ten Revolution, "
+                 "Eucerin Hyaluron 3X, Bioheal BOH, CNP, Centellian24), brightening creams (Goodal, "
+                 "isoi, AHC Gluta Bright), hydrogel patches from Mediheal, Abib and Biodance, "
+                 "a ₩1,000–₩5,000 Daiso eye shelf, prices checked on 27 December 2026, "
+                 "tax refunds and the 100 ml carry-on rule."),
+        "excerpt": ("Seoul winter shows around the eyes first. The K-beauty answer is a small tube: "
+                    "Beauty of Joseon's 0.02% retinal serum, AHC's full-face eye cream, Eucerin and "
+                    "Aestura, or a ₩3,000 Daiso retinol cream — plus a jar of hydrogel patches at "
+                    "₩187–₩475 a pair. What Olive Young, Daiso and duty free charge in won."),
+        "image": "/assets/images/hero-korean-eye-cream.jpg",
+        "image_alt": "A woman in a white bathrobe dabbing cream under her eye with black-polished fingertips at a mirror on a blue background",
+        "read": "13 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("types", "Five eye-care formats, matched to your problem"),
+            ("awards", "The 2026 Olive Young Awards: where eye care sits"),
+            ("retinal", "Retinal and retinol eye creams: the actives shelf"),
+            ("daily", "Daily moisture, peptides and full-face eye creams"),
+            ("dark-circle", "Vitamin C, dark circles and brightening eye creams"),
+            ("patches", "Hydrogel eye patches: what a jar actually does"),
+            ("daiso", "Daiso: the ₩1,000–₩5,000 eye shelf"),
+            ("routine", "A Seoul winter eye routine"),
             ("price-table", "Prices compared"),
             ("channels", "Olive Young vs Daiso vs Global vs duty free"),
             ("refund-flight", "Tax refund and the 100 ml carry-on rule"),
