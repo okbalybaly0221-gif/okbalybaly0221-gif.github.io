@@ -28,7 +28,8 @@ SITE_URL = "https://seoulbeautynote.com"
 SITE_HOST = re.sub(r"^https?://", "", SITE_URL).rstrip("/")
 SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
-SITE_DESC = ("An independent Seoul shopping edit: Korean eye creams, retinal eye serums "
+SITE_DESC = ("An independent Seoul shopping edit: Korean primers, setting sprays, "
+             "setting fixers and finishing powders, Korean eye creams, retinal eye serums "
              "and hydrogel eye patches, Olive Young must-buys, "
              "Korean toners, milky toners, first essences and mist toners, "
              "Korean lip balms, lip masks, lip oils and winter lip care, "
@@ -49,7 +50,7 @@ SITE_DESC = ("An independent Seoul shopping edit: Korean eye creams, retinal eye
              "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-27"
+UPDATED = "2026-12-28"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -1001,6 +1002,48 @@ POSTS = [
             ("patches", "Hydrogel eye patches: what a jar actually does"),
             ("daiso", "Daiso: the ₩1,000–₩5,000 eye shelf"),
             ("routine", "A Seoul winter eye routine"),
+            ("price-table", "Prices compared"),
+            ("channels", "Olive Young vs Daiso vs Global vs duty free"),
+            ("refund-flight", "Tax refund and the 100 ml carry-on rule"),
+            ("phrases", "What to say at the counter"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "best-korean-primers-setting-sprays-powders-seoul",
+        "file": "best-korean-primers-setting-sprays-powders-seoul.html",
+        "category": "Makeup",
+        "filter": "makeup",
+        "published": "2026-12-28",
+        "title": "Best Korean Primers, Setting Sprays & Finishing Powders to Buy in Seoul: Olive Young, Daiso & Winter Prices",
+        "short_title": "Korean primers, setting sprays & finishing powders",
+        "h1": "Best Korean Primers, Setting Sprays & Finishing Powders to Buy in Seoul",
+        "subtitle": "So Natural's award-winning fixer, Yunjac's base prep and About Tone's blur pact — plus pore primers, Urban Decay All Nighter, Innisfree Pore Blur, Laneige Neo and a ₩3,000–₩5,000 Daiso shelf, priced in won with the winter routine and the 100 ml carry-on rule",
+        "desc": ("Korean primers, setting sprays, setting fixers and finishing powders in Seoul: "
+                 "the 2026 Olive Young Awards base podium (So Natural All Day Tight Makeup Setting "
+                 "Fixer, Yunjac Skin Perfecting Protective Base Prep, About Tone Blur Powder Pact), "
+                 "pore primers from Banila Co, VDL, Hince and Benefit, hydrating preps, Urban Decay "
+                 "All Nighter, 3CE, Hera and Too Cool for School fixers, Innisfree Pore Blur, Laneige "
+                 "Neo Powder, Espoir Fresh Setting Powder, a ₩3,000–₩5,000 Daiso base shelf, "
+                 "Olive Young Global and duty-free comparisons, prices checked on 28 December 2026, "
+                 "tax refunds and the 100 ml carry-on rule for sprays."),
+        "excerpt": ("Seoul winter tests base makeup: dry heat inside, cold wind out. The 2026 Olive Young "
+                    "Awards handed the base crown to a setting fixer — So Natural's 120ml at ₩18,000. "
+                    "Here are the primers, fixers and powders worth packing: Yunjac's Base Prep, "
+                    "About Tone's Blur Pact, Banila Co's pore primer, Urban Decay All Nighter, "
+                    "Innisfree Pore Blur, Laneige Neo and the ₩3,000–₩5,000 Daiso shelf."),
+        "image": "/assets/images/hero-korean-setting-spray.jpg",
+        "image_alt": "A woman with closed eyes spraying an unlabelled amber mist bottle toward her face",
+        "read": "13 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("types", "Primer, spray, powder: what each one does"),
+            ("awards", "The 2026 Olive Young Awards: the base podium"),
+            ("primers", "Primers and base preps: from pore-filling to hydration"),
+            ("sprays", "Setting sprays and fixers: mist, hold and finish"),
+            ("powders", "Finishing powders and pacts: loose, pressed, sebum"),
+            ("daiso", "Daiso: the ₩3,000–₩5,000 base shelf"),
+            ("routine", "Skin-type pairings and a Seoul winter routine"),
             ("price-table", "Prices compared"),
             ("channels", "Olive Young vs Daiso vs Global vs duty free"),
             ("refund-flight", "Tax refund and the 100 ml carry-on rule"),
