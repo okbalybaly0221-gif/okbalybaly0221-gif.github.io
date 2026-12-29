@@ -28,7 +28,8 @@ SITE_URL = "https://seoulbeautynote.com"
 SITE_HOST = re.sub(r"^https?://", "", SITE_URL).rstrip("/")
 SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
-SITE_DESC = ("An independent Seoul shopping edit: Korean primers, setting sprays, "
+SITE_DESC = ("An independent Seoul shopping edit: Korean concealers, colour correctors and "
+             "pot concealers, Korean primers, setting sprays, "
              "setting fixers and finishing powders, Korean eye creams, retinal eye serums "
              "and hydrogel eye patches, Olive Young must-buys, "
              "Korean toners, milky toners, first essences and mist toners, "
@@ -50,7 +51,7 @@ SITE_DESC = ("An independent Seoul shopping edit: Korean primers, setting sprays
              "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-28"
+UPDATED = "2026-12-29"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -1044,6 +1045,47 @@ POSTS = [
             ("powders", "Finishing powders and pacts: loose, pressed, sebum"),
             ("daiso", "Daiso: the ₩3,000–₩5,000 base shelf"),
             ("routine", "Skin-type pairings and a Seoul winter routine"),
+            ("price-table", "Prices compared"),
+            ("channels", "Olive Young vs Daiso vs Global vs duty free"),
+            ("refund-flight", "Tax refund and the 100 ml carry-on rule"),
+            ("phrases", "What to say at the counter"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "best-korean-concealers-color-correctors-seoul",
+        "file": "best-korean-concealers-color-correctors-seoul.html",
+        "category": "Makeup",
+        "filter": "makeup",
+        "published": "2026-12-29",
+        "title": "Best Korean Concealers, Color Correctors & Pot Concealers to Buy in Seoul: Olive Young, Daiso & Winter Prices",
+        "short_title": "Korean concealers & colour correctors",
+        "h1": "Best Korean Concealers, Color Correctors & Pot Concealers to Buy in Seoul",
+        "subtitle": "The 2026 Hwahae concealer podium — Bona Medusa, Luna Cover Fit EX and The SAEM Triple Pot — plus TFIT Cover Up Pro, Dasique and Jung Saem Mool palettes, colour correctors, a ₩1,000–₩5,000 Daiso shelf, shade codes and the 100 ml carry-on rule",
+        "desc": ("Korean concealers, colour correctors and pot concealers in Seoul: The SAEM Cover "
+                 "Perfection Tip Concealer, Luna Long Lasting Tip Concealer EX, TFIT Cover Up Pro, "
+                 "Clio Kill Cover Founwear, Wakemake, Dasique Pro Concealer Palette, Jung Saem Mool "
+                 "Artist Concealer Palette, Bona Medusa Fantasy Concealer, Dinto and Luna colour "
+                 "correctors, Daiso Drop Be Colors, concealer brushes, Olive Young Global and "
+                 "duty-free comparisons, prices checked on 29 December 2026, tax refunds and the "
+                 "100 ml carry-on rule."),
+        "excerpt": ("The smallest bottle on the Olive Young makeup floor decides how a base looks by "
+                    "4 p.m. The SAEM's ₩7,700 tip concealer, Luna's 21-shade EX, TFIT's 12-hour pot, "
+                    "Dasique and Jung Saem Mool palettes, colour correctors — and a Daiso Drop Be "
+                    "Colors shelf from ₩3,000, priced in won."),
+        "image": "/assets/images/hero-korean-concealer.jpg",
+        "image_alt": "A woman smiling while tapping liquid concealer under her eye with a small brush",
+        "read": "13 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("types", "Tip, pot, stick or corrector: what each one does"),
+            ("awards", "The 2026 awards: no concealer category at Olive Young"),
+            ("liquids", "Liquid and tip concealers: from ₩7,700 to ₩51,000"),
+            ("pots", "Pot and palette concealers: mixing your own shade"),
+            ("correctors", "Colour correctors: green, peach, lavender and yellow"),
+            ("daiso", "Daiso: the ₩1,000–₩5,000 concealer shelf"),
+            ("howto", "Dark circles, blemishes, redness and winter flaking"),
+            ("shades", "Reading Korean shade codes and finding your match"),
             ("price-table", "Prices compared"),
             ("channels", "Olive Young vs Daiso vs Global vs duty free"),
             ("refund-flight", "Tax refund and the 100 ml carry-on rule"),
