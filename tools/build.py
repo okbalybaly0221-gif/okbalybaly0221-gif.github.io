@@ -28,7 +28,8 @@ SITE_URL = "https://seoulbeautynote.com"
 SITE_HOST = re.sub(r"^https?://", "", SITE_URL).rstrip("/")
 SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
-SITE_DESC = ("An independent Seoul shopping edit: Korean concealers, colour correctors and "
+SITE_DESC = ("An independent Seoul shopping edit: Korean BB creams, tone-up creams and serum "
+             "foundations, Korean concealers, colour correctors and "
              "pot concealers, Korean primers, setting sprays, "
              "setting fixers and finishing powders, Korean eye creams, retinal eye serums "
              "and hydrogel eye patches, Olive Young must-buys, "
@@ -51,7 +52,7 @@ SITE_DESC = ("An independent Seoul shopping edit: Korean concealers, colour corr
              "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-29"
+UPDATED = "2026-12-30"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -1086,6 +1087,47 @@ POSTS = [
             ("daiso", "Daiso: the ₩1,000–₩5,000 concealer shelf"),
             ("howto", "Dark circles, blemishes, redness and winter flaking"),
             ("shades", "Reading Korean shade codes and finding your match"),
+            ("price-table", "Prices compared"),
+            ("channels", "Olive Young vs Daiso vs Global vs duty free"),
+            ("refund-flight", "Tax refund and the 100 ml carry-on rule"),
+            ("phrases", "What to say at the counter"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "best-korean-bb-creams-tone-up-foundations-seoul",
+        "file": "best-korean-bb-creams-tone-up-foundations-seoul.html",
+        "category": "Makeup",
+        "filter": "makeup",
+        "published": "2026-12-30",
+        "title": "Best Korean BB Creams, Tone-Up Creams & Liquid Foundations to Buy in Seoul: Olive Young, Daiso & Winter Prices",
+        "short_title": "Korean BB creams, tone-up creams & foundations",
+        "h1": "Best Korean BB Creams, Tone-Up Creams & Liquid Foundations to Buy in Seoul",
+        "subtitle": "Espoir's award-winning Derma Cover Blemish Balm, Numbuzin's beige tone-up and Vanilla Co's serum foundation — plus Cell Fusion C, Goodal, Anua, About Tone, Espoir Be Glow, Hera and a ₩3,000–₩5,000 Daiso BB shelf, priced in won with shade codes, the winter routine and the 100 ml carry-on rule",
+        "desc": ("Korean BB creams, tone-up creams and liquid foundations in Seoul: the 2026 "
+                 "Hwahae Beauty Awards podiums (Espoir Derma Cover Blemish Balm, Cell Fusion C Skin "
+                 "Blemish Balm Intensive, Anua Matt But Glow Cover Beige; I.Lo:ve and It's Skin tone-up; "
+                 "Finv and About Tone foundations), Olive Young's base MD's Pick, Numbuzin No.3 Tone Up "
+                 "Beige, Vanilla Co serum foundation, Espoir Be Glow and Be Velvet, Hera, Giverny, Clio, "
+                 "Daiso Dermablock, shade codes, Olive Young Global and duty-free comparisons, prices "
+                 "checked on 30 December 2026, tax refunds and the 100 ml carry-on rule."),
+        "excerpt": ("Seoul's winter base is a three-way choice: a BB cream, a tone-up cream or a "
+                    "serum foundation. The 2026 Hwahae award winners, Espoir's Olive Young MD's Pick, "
+                    "Numbuzin's beige tone-up, About Tone and Vanilla Co priced in won — plus a "
+                    "₩3,000–₩5,000 Daiso BB shelf and the shade codes to match."),
+        "image": "/assets/images/hero-korean-bb-cream.jpg",
+        "image_alt": "A woman pressing a black makeup brush to her cheek in window light",
+        "read": "13 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("types", "BB cream, tone-up, cover lotion or foundation?"),
+            ("awards", "The 2026 awards: BB cream finally has a podium"),
+            ("bb-creams", "Best Korean BB creams and blemish balms"),
+            ("tone-up", "Best tone-up creams and no-foundation skin tints"),
+            ("foundations", "Best liquid and serum foundations for a Seoul winter"),
+            ("daiso", "Daiso: the ₩3,000–₩5,000 BB and tone-up shelf"),
+            ("shades", "Reading Korean shade codes and finding your match"),
+            ("winter", "A Seoul winter base routine"),
             ("price-table", "Prices compared"),
             ("channels", "Olive Young vs Daiso vs Global vs duty free"),
             ("refund-flight", "Tax refund and the 100 ml carry-on rule"),
