@@ -28,7 +28,8 @@ SITE_URL = "https://seoulbeautynote.com"
 SITE_HOST = re.sub(r"^https?://", "", SITE_URL).rstrip("/")
 SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
-SITE_DESC = ("An independent Seoul shopping edit: Korean BB creams, tone-up creams and serum "
+SITE_DESC = ("An independent Seoul shopping edit: Korean contour, shading, bronzer and "
+             "highlighter, Korean BB creams, tone-up creams and serum "
              "foundations, Korean concealers, colour correctors and "
              "pot concealers, Korean primers, setting sprays, "
              "setting fixers and finishing powders, Korean eye creams, retinal eye serums "
@@ -52,7 +53,7 @@ SITE_DESC = ("An independent Seoul shopping edit: Korean BB creams, tone-up crea
              "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-30"
+UPDATED = "2026-12-31"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -1128,6 +1129,49 @@ POSTS = [
             ("daiso", "Daiso: the ₩3,000–₩5,000 BB and tone-up shelf"),
             ("shades", "Reading Korean shade codes and finding your match"),
             ("winter", "A Seoul winter base routine"),
+            ("price-table", "Prices compared"),
+            ("channels", "Olive Young vs Daiso vs Global vs duty free"),
+            ("refund-flight", "Tax refund and the 100 ml carry-on rule"),
+            ("phrases", "What to say at the counter"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "best-korean-contour-shading-highlighter-seoul",
+        "file": "best-korean-contour-shading-highlighter-seoul.html",
+        "category": "Makeup",
+        "filter": "makeup",
+        "published": "2026-12-31",
+        "title": "Best Korean Contour, Shading, Bronzer & Highlighter to Buy in Seoul: Olive Young, Daiso & Winter Prices",
+        "short_title": "Korean contour, shading, bronzer & highlighter",
+        "h1": "Best Korean Contour, Shading, Bronzer & Highlighter to Buy in Seoul",
+        "subtitle": "Peripera's V-Shading, Too Cool For School's By Rodin and Veiled Contour, Rom&nd's contour palette, Clio's Glass & Highlighter and Hince's Radiance Balm — plus Etude, TAG, Glint, 2aN, Laura Mercier and a ₩3,000–₩5,000 Daiso shelf, priced in won with undertone and deep-skin notes and the carry-on rule",
+        "desc": ("Korean contour, shading, bronzer and highlighters in Seoul: the 2026 Olive Young Awards "
+                 "Contouring podium (Lilybyred, Hince Radiance Balm, Too Cool For School By Rodin Shading, "
+                 "Freshian) and Hwahae's 2026 contouring and highlighter winners (Peripera V-Shading, TAG "
+                 "Dual Multi Shading, Clio Glass & Highlighter), TCFS Veiled Contour, Etude Shadow Shading, "
+                 "Rom&nd Better Than Contour, I'M MEME and Colorgram sticks, Glint EX, 2aN, Laura Mercier, "
+                 "Benefit Hoola, Daiso TAG, Two Edit and Milktouch, undertone and deeper-skin advice, Olive "
+                 "Young Global, US and duty-free comparisons, prices checked on 31 December 2026, tax refunds "
+                 "and the 100 ml carry-on rule."),
+        "excerpt": ("Seoul's 2026 contouring podium is mostly glow: a blush balm, a highlighter balm and one "
+                    "powder shading. Peripera's V-Shading, Too Cool For School's By Rodin and Veiled Contour, "
+                    "Rom&nd's palette, Clio's Glass & Highlighter and Hince's Radiance Balm priced in won — plus "
+                    "a ₩3,000–₩5,000 Daiso shelf, the rare bronzer and what works on deeper skin."),
+        "image": "/assets/images/hero-korean-contour-makeup.jpg",
+        "image_alt": "A makeup artist brushes powder onto the cheek of a woman sitting at a lit vanity mirror",
+        "read": "13 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("types", "Shading, contour, bronzer and highlighter: what each one does"),
+            ("awards", "The 2026 awards: contouring on the Olive Young podium"),
+            ("powders", "Best Korean powder shading and contour palettes"),
+            ("sticks", "Best stick, balm and cream contour"),
+            ("highlighters", "Best Korean highlighters: powder, balm and liquid"),
+            ("bronzer", "Where to find bronzer in Seoul"),
+            ("daiso", "Daiso: the ₩3,000–₩5,000 contour and highlighter shelf"),
+            ("undertone", "Cool, warm, neutral and deep: choosing your shading shade"),
+            ("winter", "A Seoul winter contour and highlighter routine"),
             ("price-table", "Prices compared"),
             ("channels", "Olive Young vs Daiso vs Global vs duty free"),
             ("refund-flight", "Tax refund and the 100 ml carry-on rule"),
