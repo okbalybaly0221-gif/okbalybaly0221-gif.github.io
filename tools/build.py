@@ -28,7 +28,9 @@ SITE_URL = "https://seoulbeautynote.com"
 SITE_HOST = re.sub(r"^https?://", "", SITE_URL).rstrip("/")
 SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
-SITE_DESC = ("An independent Seoul shopping edit: Korean contour, shading, bronzer and "
+SITE_DESC = ("An independent Seoul shopping edit: Chicor, The Hyundai Seoul and department "
+             "store beauty halls versus Olive Young, luxury and niche K-beauty prices in Seoul, "
+             "Korean contour, shading, bronzer and "
              "highlighter, Korean BB creams, tone-up creams and serum "
              "foundations, Korean concealers, colour correctors and "
              "pot concealers, Korean primers, setting sprays, "
@@ -53,7 +55,7 @@ SITE_DESC = ("An independent Seoul shopping edit: Korean contour, shading, bronz
              "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2026-12-31"
+UPDATED = "2027-01-01"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -1175,6 +1177,43 @@ POSTS = [
             ("price-table", "Prices compared"),
             ("channels", "Olive Young vs Daiso vs Global vs duty free"),
             ("refund-flight", "Tax refund and the 100 ml carry-on rule"),
+            ("phrases", "What to say at the counter"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "chicor-department-store-kbeauty-seoul-guide",
+        "file": "chicor-department-store-kbeauty-seoul-guide.html",
+        "category": "Shopping Guides",
+        "filter": "shopping",
+        "published": "2027-01-01",
+        "title": "Chicor, The Hyundai Seoul & Department Store Beauty Halls vs. Olive Young: Where to Shop Luxury & Niche K-Beauty in Seoul (2027)",
+        "short_title": "Chicor & department store beauty halls vs Olive Young",
+        "h1": "Chicor, Department Store Beauty Halls & Olive Young: Where to Buy Luxury K-Beauty in Seoul",
+        "subtitle": "Chicor's Seoul stores, The Hyundai Seoul's first floor, the Myeongdong, Gangnam and Jamsil beauty halls, and what Sulwhasoo, Hera, Whoo and Dior actually cost in 2027 — with the tax-refund desks and the cabin-bag rule",
+        "desc": ("Chicor and department store beauty halls versus Olive Young: CHICOR Myeongdong, "
+                 "Hongdae, Gangnam Station and COEX, The Hyundai Seoul's 1F beauty floor, Shinsegae "
+                 "Main and Gangnam, Lotte Main and Lotte World Mall, Amore Yongsan HERA Custom Match, "
+                 "Sulwhasoo, Hera and Whoo prices, tax-refund desks and the 100 ml carry-on rule."),
+        "excerpt": ("Chicor's Seoul stores, The Hyundai Seoul's first floor and the Myeongdong, Gangnam "
+                    "and Jamsil beauty halls — what Sulwhasoo, Hera, Whoo and Dior cost in 2027, and "
+                    "where to claim the refund."),
+        "image": "/assets/images/hero-hyundai-department-store-seoul.jpg",
+        "image_alt": "The white curving atrium of a Korean department store with a tall tree in the centre and shoppers on the balconies above",
+        "read": "13 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("three-tiers", "Three tiers of Seoul beauty shop"),
+            ("chicor", "CHICOR, branch by branch"),
+            ("hyundai", "The Hyundai Seoul"),
+            ("shinsegae", "Shinsegae Main and Gangnam"),
+            ("lotte", "Lotte Main and Lotte World Mall"),
+            ("seongsu", "Seongsu and Yongsan in 2027"),
+            ("luxury", "What department stores have"),
+            ("olive-young", "Where Olive Young still wins"),
+            ("price-table", "Prices compared"),
+            ("stores-compared", "Stores compared"),
+            ("refund-flight", "Tax refund and the 100 ml rule"),
             ("phrases", "What to say at the counter"),
             ("faq", "FAQ"),
         ],
