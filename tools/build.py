@@ -28,7 +28,9 @@ SITE_URL = "https://seoulbeautynote.com"
 SITE_HOST = re.sub(r"^https?://", "", SITE_URL).rstrip("/")
 SITE_NAME = "Seoul Beauty Note"
 SITE_TAGLINE = "The K-beauty & Seoul shopping edit"
-SITE_DESC = ("An independent Seoul shopping edit: Chicor, The Hyundai Seoul and department "
+SITE_DESC = ("An independent Seoul shopping edit: Korean men's skincare and grooming, "
+             "cover lotions, sun sticks and the 2026 Olive Young Awards men's winners, "
+             "Chicor, The Hyundai Seoul and department "
              "store beauty halls versus Olive Young, luxury and niche K-beauty prices in Seoul, "
              "Korean contour, shading, bronzer and "
              "highlighter, Korean BB creams, tone-up creams and serum "
@@ -55,7 +57,7 @@ SITE_DESC = ("An independent Seoul shopping edit: Chicor, The Hyundai Seoul and 
              "and how Korea tax-refund rules actually work.")
 OG_IMAGE = "/assets/img/og-image.jpg"
 PUBLISHED = "2026-12-10"
-UPDATED = "2027-01-01"
+UPDATED = "2027-01-02"
 
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
@@ -1215,6 +1217,42 @@ POSTS = [
             ("stores-compared", "Stores compared"),
             ("refund-flight", "Tax refund and the 100 ml rule"),
             ("phrases", "What to say at the counter"),
+            ("faq", "FAQ"),
+        ],
+    },
+    {
+        "slug": "korean-mens-skincare-grooming-seoul-guide",
+        "file": "korean-mens-skincare-grooming-seoul-guide.html",
+        "category": "Shopping Guides",
+        "filter": "shopping",
+        "published": "2027-01-02",
+        "title": "Korean Men's Skincare & Grooming Guide in Seoul: Olive Young Awards, All-in-Ones, Cover Lotions & Daiso (2027)",
+        "short_title": "Korean men's grooming: Olive Young, Daiso & duty free",
+        "h1": "Korean Men's Skincare & Grooming in Seoul: What to Buy in 2027",
+        "subtitle": "The 2026 Olive Young Awards men's winners, all-in-ones, cover lotions and sun sticks, shaving and hair styling, Daiso's men's corner, and the honest shade limits — with prices checked on 2 January 2027",
+        "desc": ("Korean men's skincare and grooming in Seoul: the 2026 Olive Young Awards men's winners, "
+                 "all-in-ones, OBgE cover lotion and B.READY shades, sun sticks, Gillette Labs, Dasu hair, "
+                 "Daiso men's finds, tax refund and the 100 ml carry-on rule."),
+        "excerpt": ("The 2026 Olive Young Awards men's shelf: an all-in-one first, a cover lotion second, "
+                    "a sun stick third. Prices for every winner and alternative at Olive Young, Daiso and "
+                    "duty free, and what really flies home."),
+        "image": "/assets/images/hero-korean-mens-grooming.jpg",
+        "image_alt": "A young man with white cleansing foam on his face in a tiled bathroom, washing his face in the morning",
+        "read": "13 min read",
+        "toc": [
+            ("quick-answer", "The 30-second answer"),
+            ("awards", "The 2026 Olive Young Awards men's winners"),
+            ("market", "Why Korean men buy these three things"),
+            ("allinone", "All-in-one essences and lotions"),
+            ("cover", "Cover lotions and the shade ceiling"),
+            ("sun", "Sun sticks and oil control"),
+            ("shave", "Shaving, after-shave and eyebrows"),
+            ("bodyhair", "Body, scalp and hair styling"),
+            ("daiso", "Daiso men's corner"),
+            ("price-table", "Prices compared"),
+            ("channels", "Olive Young vs Daiso vs Global vs duty free"),
+            ("phrases", "What to say at the counter"),
+            ("refund-flight", "Tax refund and the 100 ml rule"),
             ("faq", "FAQ"),
         ],
     },
